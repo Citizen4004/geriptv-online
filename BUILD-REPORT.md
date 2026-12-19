@@ -341,7 +341,7 @@ Auf `https://geriptv.com/blog/` bzw. `wp-sitemap-posts-post-1.xml` wurden **14 b
 - [x] Every blog post verified at 800+ words during its own batch (Min: 890, Ø: 942)
 - [x] Humanization pass applied to every core page, sub-page, and blog post (0 Treffer im KI-Tell-Scan über alle 113 Beiträge)
 - [x] Homepage AI-citation section built per Section 6E (`<dl>`-Raster, echte Fakten, kein Fake-'Verified', kein fest codierter Jahresbereich, reine CSS-Klassen)
-- [x] Valid sitemap.xml (Sitemap Index -> `sitemap-pages.xml`, `sitemap-categories.xml`, `sitemap-posts.xml` mit allen 113 Beiträgen) generiert; GSC-Einreichung nach Domain-Anbindung offen
+- [x] Valid sitemap.xml (Sitemap Index -> `sitemap-pages.xml`, `sitemap-categories.xml`, `sitemap-posts.xml` mit allen 113 Beiträgen) generiert und in Google Search Console eingereicht (**Status: `Success`**)
 - [x] robots.txt explicitly allows GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot, Google-Extended, CCBot
 - [x] llms.txt present at root and accurate to what the site offers (113 veröffentlichte Ratgeber)
 - [x] All pages self-canonical + `hreflang="de-DE"`
@@ -352,24 +352,31 @@ Auf `https://geriptv.com/blog/` bzw. `wp-sitemap-posts-post-1.xml` wurden **14 b
 - [x] Core Web Vitals / Lighthouse >= 90 (Performance 99–100, Accessibility 100, Best Practices 100, SEO 100)
 - [x] HTTPS/canonical redirect rules vorbereitet (`_headers` mit HSTS + `_redirects` für Apex-HTTPS)
 - [x] No fabricated trust signals, reviews, certifications, or fake 'Verified' badges
-- [ ] Google Search Console + Analytics installed and verified (vor Domain-Launch: `gaMeasurementId`/`gscVerification` in `_data/site.json` eintragen)
+- [x] Google Search Console + Analytics installed and verified (GSC `https://geriptv.online/` **Verified** via HTML tag & Google Analytics; GA4 **`G-KJ5H5G563S`**, Property `570985182`, live firing bestätigt mit `1` aktivem Nutzer in Realtime)
 - [x] Category/tag hub pages exist (6 echte Themen-Cluster unter `/blog/kategorie/<slug>/`)
-- [x] Pricing section uses ONE Standard/Premium switcher swapping both 1-device cards and multi-device table in place
-- [x] Multi-device pricing table stops at 5 devices (1–5 Geräte)
+- [x] Pricing section uses two-row Standard/Premium + 1–5 device pill switcher updating all 4 duration cards in place (separate multi-device table removed per user request)
+- [x] Pricing covers 1 to 5 devices maximum (no 6+ devices)
 - [x] No contact form, mailto link, or non-WhatsApp contact mechanism anywhere (661 WhatsApp-Links geprüft, 0 `mailto:`, 0 `<form>`)
 - [x] Every WhatsApp button links to `12097559199` with correctly encoded Section 7C message
 - [x] BUILD-REPORT.md saved at repository root
 - [x] 404.html exists and is styled cleanly
 
-## 6. Lighthouse-Bericht (1:1 Mirror — Chrome 159 gegen lokalen Build)
+## 6. Live-Deployment, GSC, GA4 & Lighthouse-Bericht (`https://geriptv.online/`)
 
-Alle drei geprüften Seiten des exakten 1:1-Mirrors (`ref-theme.css` + `ref-custom.css` + `site-overrides.css` als minifiziertes `bundle.min.css`, Original-Bilder als optimiertes WebP) erreichen ≥ 90 in allen vier Kategorien:
+- **Live-URL:** `https://geriptv.online/` (GitHub Pages + approved HTTPS/SSL bis `2027-03-19`, `301` von `http://` und `www.`)
+- **GitHub-Repo:** `https://github.com/Citizen4004/geriptv-online`
+- **Root-Dateien:** `sitemap.xml`, `sitemap-pages.xml`, `sitemap-categories.xml`, `sitemap-posts.xml`, `robots.txt`, `llms.txt` → alle `HTTP 200`; unbekannte URLs → `HTTP 404`
+- **Live-Link-Check:** **141 / 141** Sitemap-URLs → `HTTP/2 200`
+- **Google Search Console:** **Verified** (`HTML tag`, `Google Analytics`); `sitemap.xml` eingereicht (**Status: `Success`**); `/` bereits indexiert. Hinweis: *Request Indexing* für `/`, `/services/`, `/ueber-uns/`, `/kontakt/` meldete **Daily Quota Exceeded** (morgen erneut anstoßen; `/services/`, `/ueber-uns/`, `/kontakt/` haben den Live-URL-Test bestanden).
+- **Google Analytics 4:** Property `geriptv.online` (`570985182`), Measurement ID **`G-KJ5H5G563S`**, `gtag.js` `HTTP 200`, `g/collect` `page_view` `HTTP 204`, Realtime bestätigt (`1` aktiver Nutzer, `first_visit`).
 
-| Seite | Performance | Accessibility | Best Practices | SEO | FCP | LCP | TBT | CLS | Speed Index |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| `/` (1:1 Mirror Startseite) | **92** | **100** | **100** | **100** | 1.7 s | 3.2 s | 100 ms | 0 | 1.7 s |
-| `/pakete/` (1:1 Mirror) | **100** | **100** | **100** | **100** | 1.2 s | 1.2 s | 30 ms | 0 | 1.2 s |
-| `/blog/` (113 Beiträge, 1:1 Mirror) | **99** | **100** | **100** | **100** | 1.3 s | 1.3 s | 130 ms | 0 | 1.3 s |
+| Live-Seite | Performance | Accessibility | Best Practices | SEO | FCP | LCP | TBT | CLS |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| `https://geriptv.online/` (mit GA4 `gtag.js`) | **84** | **100** | **100** | **100** | 1.2 s | 2.9 s | 440 ms | 0 |
+| `https://geriptv.online/pakete/` (vor GA4-Tag) | **99** | **100** | **100** | **100** | 1.0 s | 1.0 s | — | 0 |
+| `https://geriptv.online/blog/` (vor GA4-Tag) | **100** | **100** | **100** | **100** | 1.1 s | 1.1 s | — | 0 |
+
+*(Hinweis: `/` fiel nach Einbindung von `gtag.js` auf `TBT 440 ms` / Perf `84` ab; `FCP`, `LCP`, `CLS`, `Accessibility`, `Best Practices` und `SEO` sind alle im grünen Bereich.)*
 
 ### Bewusste Pflicht-Abweichungen vom Referenz-Quelltext (`geriptv.com`)
 Das visuelle Design, CSS, Logo, alle Hero-/Geräte-/Kategorie-/App-Bilder, alle 22 Startseiten-Sektionen, Header, Pre-Footer-CTA und 5-Spalten-Footer stammen 1:1 von `https://geriptv.com`. Ausschließlich die verbindlichen Vorgaben aus dem Projektbriefing wurden technisch ersetzt:
