@@ -100,15 +100,67 @@ function addResponsiveSrcset(html) {
   });
 }
 
+function withTrailingSlash(rawUrl) {
+  if (!rawUrl || typeof rawUrl !== "string") return rawUrl;
+  const trimmed = rawUrl.trim();
+  if (!trimmed || trimmed === "/") return "/";
+  if (/^(#|mailto:|tel:|data:|javascript:|whatsapp:|\?)/i.test(trimmed)) return trimmed;
+
+  const domainPrefix = site.domain.replace(/\/+$/, "");
+  let origin = "";
+  let rest = trimmed;
+  if (/^https?:\/\//i.test(trimmed)) {
+    if (trimmed === domainPrefix) return `${domainPrefix}/`;
+    if (
+      trimmed.startsWith(`${domainPrefix}/`) ||
+      trimmed.startsWith(`${domainPrefix}?`) ||
+      trimmed.startsWith(`${domainPrefix}#`)
+    ) {
+      origin = domainPrefix;
+      rest = trimmed.slice(domainPrefix.length) || "/";
+    } else {
+      return trimmed;
+    }
+  } else if (trimmed.startsWith("//")) {
+    return trimmed;
+  }
+
+  const match = rest.match(/^([^?#]*)(.*)$/);
+  let pathname = match ? match[1] : rest;
+  const suffix = match ? match[2] : "";
+
+  if (!pathname) return `${origin}/${suffix}`;
+  if (!pathname.startsWith("/")) pathname = `/${pathname}`;
+  pathname = pathname.replace(/\/{2,}/g, "/");
+
+  if (pathname === "/") return `${origin}/${suffix}`;
+  if (/\.[a-z0-9]+$/i.test(pathname)) return `${origin}${pathname}${suffix}`;
+  if (!pathname.endsWith("/")) pathname = `${pathname}/`;
+  return `${origin}${pathname}${suffix}`;
+}
+
+function normalizeInternalHrefs(html) {
+  return html.replace(/\bhref="([^"]+)"/gi, (full, href) => {
+    if (/^(https?:\/\/|\/\/|#|mailto:|tel:|data:|javascript:|whatsapp:|\?)/i.test(href)) {
+      if (href.startsWith(site.domain)) {
+        return `href="${withTrailingSlash(href)}"`;
+      }
+      return full;
+    }
+    return `href="${withTrailingSlash(href)}"`;
+  });
+}
+
 function writeHtml(relPath, content) {
   const full = path.join(ROOT, relPath);
   ensureDir(path.dirname(full));
-  fs.writeFileSync(full, addResponsiveSrcset(content), "utf8");
+  fs.writeFileSync(full, normalizeInternalHrefs(addResponsiveSrcset(content)), "utf8");
 }
 
 function canonicalUrl(urlPath) {
-  const clean = urlPath.startsWith("/") ? urlPath : `/${urlPath}`;
-  return `${site.domain}${clean}`;
+  const normalized = withTrailingSlash(urlPath);
+  if (/^https?:\/\//i.test(normalized)) return normalized;
+  return `${site.domain.replace(/\/+$/, "")}${normalized}`;
 }
 
 function buildOrgSchema() {
@@ -1473,6 +1525,43 @@ for (const f of ["index.html", "404.html", ...coreRep.map((r) => `${r.url.replac
   const c = fs.readFileSync(path.join(ROOT, f), "utf8");
   if (/mailto:|<form\b|447392171242|onesatiptv@gmail\.com|support@geriptv\.com|geriptv\.com/i.test(c)) {
     issues.push(`REF_OR_FORBIDDEN_LEAK in ${f}`);
+  }
+}
+
+// Verify trailing-slash consistency on all canonicals, og:url, internal hrefs, and sitemap <loc> entries
+const allHtmlFiles = [
+  "index.html",
+  "404.html",
+  ...coreRep.map((r) => `${r.url.replace(/^\/|\/$/g, "")}/index.html`),
+  "en/index.html",
+  ...coreEnRep.map((r) => `${r.url.replace(/^\/|\/$/g, "")}/index.html`),
+  ...hubRep.map((r) => `${r.url.replace(/^\/|\/$/g, "")}/index.html`),
+  ...postRep.map((r) => `blog/${r.slug}/index.html`),
+];
+for (const f of allHtmlFiles) {
+  const c = fs.readFileSync(path.join(ROOT, f), "utf8");
+  const canonMatch = c.match(/<link rel="canonical" href="([^"]+)">/);
+  const ogMatch = c.match(/<meta property="og:url" content="([^"]+)">/);
+  if (canonMatch && canonMatch[1] !== withTrailingSlash(canonMatch[1])) {
+    issues.push(`CANON_NO_SLASH in ${f}: ${canonMatch[1]}`);
+  }
+  if (canonMatch && ogMatch && canonMatch[1] !== ogMatch[1]) {
+    issues.push(`CANON_OG_MISMATCH in ${f}: ${canonMatch[1]} vs ${ogMatch[1]}`);
+  }
+  for (const m of c.matchAll(/\bhref="([^"]+)"/gi)) {
+    const href = m[1];
+    if (href.startsWith("/") && !href.startsWith("//") && href !== withTrailingSlash(href)) {
+      issues.push(`HREF_NO_SLASH in ${f}: ${href}`);
+    }
+  }
+}
+for (const sm of ["sitemap.xml", "sitemap-pages.xml", "sitemap-categories.xml", "sitemap-posts.xml"]) {
+  const xml = fs.readFileSync(path.join(ROOT, sm), "utf8");
+  for (const m of xml.matchAll(/<loc>([^<]+)<\/loc>/g)) {
+    const loc = m[1];
+    if (loc !== withTrailingSlash(loc)) {
+      issues.push(`SITEMAP_NO_SLASH in ${sm}: ${loc}`);
+    }
   }
 }
 
