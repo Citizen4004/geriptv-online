@@ -1,0 +1,184 @@
+{
+  "brand": "GERIPTV",
+  "tagline": "STREAM SMARTER",
+  "domain": "https://geriptv.online",
+  "referenceDomain": "https://geriptv.com",
+  "language": "de-DE",
+  "hreflang": "de-DE",
+  "country": "Germany",
+  "countryDe": "Deutschland",
+  "email": "contact@truwavetv.com",
+  "phoneDisplay": "+1 (209) 755-9199",
+  "phoneE164": "+12097559199",
+  "whatsappDigits": "12097559199",
+  "lastUpdated": "2026-12-19",
+  "lastUpdatedLabel": "19. Dezember 2026",
+  "gaMeasurementId": "",
+  "gscVerification": "",
+  "whatsappMessages": {
+    "trial": "Hello GERIPTV 👋\nI would like to get a free trial!",
+    "general": "Hello GERIPTV 👋\nI would like to know more about your service."
+  },
+  "plans": [
+    {
+      "id": "standard",
+      "name": "Standard",
+      "labelDe": "Standard",
+      "summary": "Zuverlässiges IPTV-Paket für den täglichen Einsatz mit über 17.000 Live-Sendern sowie über 100.000 Filmen und Serien in FHD und HD.",
+      "channels": "+17.000 weltweite Sender",
+      "channelsEn": "+17K Worldwide Channels",
+      "vod": "+100.000 Filme und Serien",
+      "vodEn": "+100K Movies and TV Shows",
+      "quality": "FHD & HD",
+      "features": [
+        "+17.000 weltweite Sender",
+        "+100.000 Filme und Serien",
+        "FHD- & HD-Sender",
+        "Sofortige Aktivierung!",
+        "Kostenlose Updates (TV & VOD)",
+        "AntiFreeze-Technologie",
+        "TV-Guide (EPG)",
+        "M3U- & MAG-Format",
+        "99 % Server-Uptime",
+        "Weltweiter Zugriff"
+      ],
+      "durations": [
+        {
+          "key": "1-month",
+          "labelDe": "1 Monat",
+          "labelEn": "1 Month",
+          "months": 1,
+          "price1": 13.99,
+          "perMonth": null,
+          "badge": "Starting from",
+          "badgeType": "neutral",
+          "bestValue": false,
+          "prices": [13.99, 24.99, 33.99, 41.99, 53.99]
+        },
+        {
+          "key": "3-months",
+          "labelDe": "3 Monate",
+          "labelEn": "3 Months",
+          "months": 3,
+          "price1": 28.99,
+          "perMonth": "$9.66/mo",
+          "badge": "SAVE 25%",
+          "badgeType": "save",
+          "bestValue": false,
+          "prices": [28.99, 48.99, 63.99, 78.99, 96.99]
+        },
+        {
+          "key": "6-months",
+          "labelDe": "6 Monate",
+          "labelEn": "6 Months",
+          "months": 6,
+          "price1": 44.99,
+          "perMonth": "$7.50/mo",
+          "badge": "SAVE 45%",
+          "badgeType": "save",
+          "bestValue": false,
+          "prices": [44.99, 74.99, 94.99, 119.99, 134.99]
+        },
+        {
+          "key": "12-months",
+          "labelDe": "12 Monate",
+          "labelEn": "12 Months",
+          "months": 12,
+          "price1": 64.99,
+          "perMonth": "$5.42/mo",
+          "badge": "SAVE 60%",
+          "badgeType": "best",
+          "bestValue": true,
+          "prices": [64.99, 94.99, 124.99, 159.99, 184.99]
+        }
+      ]
+    },
+    {
+      "id": "premium",
+      "name": "Premium",
+      "labelDe": "Premium",
+      "summary": "Erweitertes IPTV-Paket mit über 33.000 weltweiten Sendern, über 120.000 Filmen und Serien sowie 4K-, FHD- und HD-Qualität.",
+      "channels": "+33.000 weltweite Sender",
+      "channelsEn": "+33K Worldwide Channels",
+      "vod": "+120.000 Filme und Serien",
+      "vodEn": "+120K Movies and TV Shows",
+      "quality": "4K, FHD & HD",
+      "features": [
+        "+33.000 weltweite Sender",
+        "+120.000 Filme und Serien",
+        "4K-, FHD- & HD-Sender",
+        "Sofortige Aktivierung!",
+        "Kostenlose Updates (TV & VOD)",
+        "AntiFreeze-Technologie",
+        "TV-Guide (EPG)",
+        "M3U- & MAG-Format",
+        "99 % Server-Uptime",
+        "Weltweiter Zugriff"
+      ],
+      "durations": [
+        {
+          "key": "1-month",
+          "labelDe": "1 Monat",
+          "labelEn": "1 Month",
+          "months": 1,
+          "price1": 16.99,
+          "perMonth": null,
+          "badge": "Starting from",
+          "badgeType": "neutral",
+          "bestValue": false,
+          "prices": [16.99, 27.99, 36.99, 44.99, 56.99]
+        },
+        {
+          "key": "3-months",
+          "labelDe": "3 Monate",
+          "labelEn": "3 Months",
+          "months": 3,
+          "price1": 34.99,
+          "perMonth": "$11.66/mo",
+          "badge": "SAVE 25%",
+          "badgeType": "save",
+          "bestValue": false,
+          "prices": [34.99, 54.99, 69.99, 84.99, 102.99]
+        },
+        {
+          "key": "6-months",
+          "labelDe": "6 Monate",
+          "labelEn": "6 Months",
+          "months": 6,
+          "price1": 54.99,
+          "perMonth": "$9.17/mo",
+          "badge": "SAVE 45%",
+          "badgeType": "save",
+          "bestValue": false,
+          "prices": [54.99, 84.99, 109.99, 129.99, 154.99]
+        },
+        {
+          "key": "12-months",
+          "labelDe": "12 Monate",
+          "labelEn": "12 Months",
+          "months": 12,
+          "price1": 79.99,
+          "perMonth": "$6.67/mo",
+          "badge": "SAVE 60%",
+          "badgeType": "best",
+          "bestValue": true,
+          "prices": [79.99, 129.99, 159.99, 189.99, 224.99]
+        }
+      ]
+    }
+  ],
+  "nav": [
+    { "label": "Startseite", "href": "/", "dot": "" },
+    { "label": "Live TV", "href": "/live-tv/", "dot": "dot-red" },
+    { "label": "Movies", "href": "/movies/", "dot": "dot-gold" },
+    { "label": "Series", "href": "/series/", "dot": "dot-purple" },
+    { "label": "Sports", "href": "/sports/", "dot": "dot-green" },
+    { "label": "Pakete", "href": "/pakete/", "dot": "" },
+    { "label": "Geräte", "href": "/geraete/", "dot": "" },
+    { "label": "Services", "href": "/services/", "dot": "" },
+    { "label": "Blog", "href": "/blog/", "dot": "" },
+    { "label": "FAQ", "href": "/faq/", "dot": "" },
+    { "label": "Über uns", "href": "/ueber-uns/", "dot": "" },
+    { "label": "Kontakt", "href": "/kontakt/", "dot": "" }
+  ]
+}

@@ -1,0 +1,529 @@
+[
+  {
+    "slug": "/live-tv/",
+    "title": "IPTV Live TV Germany: Channels, EPG & HD | GERIPTV",
+    "metaDescription": "Watch IPTV Live TV in Germany with GERIPTV: +17K channels on Standard, +33K on Premium, EPG guide, AntiFreeze servers, and fast WhatsApp activation.",
+    "eyebrow": "Live TV Germany",
+    "h1": "Live TV via IPTV in Germany with EPG and HD up to 4K",
+    "heroImage": "/assets/ref/images/category-germany.webp",
+    "heroAlt": "Living room Smart TV setup for live IPTV streaming in Germany",
+    "breadcrumb": [
+      { "name": "Home", "url": "/en/" },
+      { "name": "Live TV", "url": "/en/live-tv/" }
+    ],
+    "summary": "This page explains how GERIPTV Live TV works in Germany, how Standard and Premium channel counts compare, and what your player needs for EPG data. It is written for households in Germany looking to add or replace traditional cable or satellite TV with internet television.",
+    "ctaPrimary": "Compare plans",
+    "ctaPrimaryUrl": "/en/pakete/",
+    "sections": [
+      {
+        "id": "live-tv-lineup",
+        "heading": "Which channels are included in GERIPTV Live TV?",
+        "directAnswer": "Standard includes +17K worldwide channels in FHD and HD, while Premium includes +33K worldwide channels in 4K, FHD and HD.",
+        "bodyHtml": "<p>Both plans deliver M3U and MAG format support so you can organize live channels in apps like IPTV Smarters, TiviMate, or IBO Player. Check our <a href=\"/en/internetgeschwindigkeit-fuer-iptv/\">IPTV internet speed guide</a> to match your connection, or browse all compatible hardware on our <a href=\"/en/geraete/\">devices overview</a>.</p><div class=\"matrix-table-wrap\"><table class=\"matrix-table\"><thead><tr><th>Feature</th><th>Standard</th><th>Premium</th></tr></thead><tbody><tr><td>Live Channels</td><td>+17K Worldwide Channels</td><td>+33K Worldwide Channels</td></tr><tr><td>Video Quality</td><td>FHD &amp; HD</td><td>4K, FHD &amp; HD</td></tr><tr><td>TV Guide (EPG)</td><td>Included</td><td>Included</td></tr><tr><td>Formats</td><td>M3U &amp; MAG</td><td>M3U &amp; MAG</td></tr><tr><td>Starting Price (1 Month, 1 Device)</td><td>$13.99</td><td>$16.99</td></tr></tbody></table></div>"
+      }
+    ],
+    "faqs": [
+      { "q": "Can I watch Live TV on multiple screens at once?", "a": "Yes. Both Standard and Premium support 1 to 5 simultaneous devices. See all exact prices on the plans page." },
+      { "q": "How do I request a free trial for Live TV?", "a": "Click any WhatsApp trial button to open a pre-filled chat with GERIPTV (+1 (209) 755-9199)." }
+    ]
+  },
+  {
+    "slug": "/movies/",
+    "title": "IPTV Movies Germany: VOD Library in HD & 4K | GERIPTV",
+    "metaDescription": "Stream movies on demand in Germany with GERIPTV: +100K movies and shows on Standard, +120K on Premium, free VOD updates, and 4K playback option.",
+    "eyebrow": "Movies on Demand",
+    "h1": "IPTV Movies on Demand for Home Cinema in Germany",
+    "heroImage": "/assets/ref/images/category-cinema.webp",
+    "heroAlt": "Home cinema screen displaying movies on demand via IPTV",
+    "breadcrumb": [
+      { "name": "Home", "url": "/en/" },
+      { "name": "Movies", "url": "/en/movies/" }
+    ],
+    "summary": "This guide covers the GERIPTV movie-on-demand library, video resolution options, and network needs for smooth film playback. It serves viewers in Germany who want live television and a large VOD catalog inside one player app.",
+    "ctaPrimary": "View plans",
+    "ctaPrimaryUrl": "/en/pakete/",
+    "sections": [
+      {
+        "id": "vod-library",
+        "heading": "How big is the VOD library on Standard and Premium?",
+        "directAnswer": "Standard includes +100K movies and TV shows in FHD and HD, and Premium offers +120K movies and TV shows including 4K.",
+        "bodyHtml": "<p>Free updates for TV channels and VOD content are included on both plans. Explore episodic content on our <a href=\"/en/series/\">IPTV series page</a> or review bandwidth benchmarks in the <a href=\"/en/internetgeschwindigkeit-fuer-iptv/\">speed guide</a>.</p>"
+      }
+    ],
+    "faqs": [
+      { "q": "Which plan includes 4K movies?", "a": "Choose the Premium plan for 4K, FHD and HD quality. Standard covers FHD and HD." }
+    ]
+  },
+  {
+    "slug": "/series/",
+    "title": "IPTV Series Germany: Seasons on Demand (2026) | GERIPTV",
+    "metaDescription": "Watch series via IPTV in Germany with GERIPTV: +100K movies and shows on Standard, +120K on Premium, organized by season for 1 to 5 devices.",
+    "eyebrow": "Series & Seasons",
+    "h1": "IPTV Series in Germany Organized by Season and Episode",
+    "heroImage": "/assets/ref/images/geriptv-device-experience.webp",
+    "heroAlt": "Smart TV and mobile devices ready for streaming IPTV series",
+    "breadcrumb": [
+      { "name": "Home", "url": "/en/" },
+      { "name": "Series", "url": "/en/series/" }
+    ],
+    "summary": "Learn how series and episodes are structured inside IPTV players and how multi-device plans support separate viewers in one household. Written for families and binge-watchers in Germany using TVs, tablets, or phones.",
+    "ctaPrimary": "Compare Standard & Premium",
+    "ctaPrimaryUrl": "/en/pakete/",
+    "sections": [
+      {
+        "id": "series-multiroom",
+        "heading": "Can different family members watch different series simultaneously?",
+        "directAnswer": "Yes, selecting a 2 to 5 device connection option allows independent parallel streams across rooms or mobile devices.",
+        "bodyHtml": "<p>See every 1 to 5 device price on the <a href=\"/en/pakete/\">GERIPTV plans page</a> and compare compatible players inside our <a href=\"/en/geraete/\">devices hub</a>.</p>"
+      }
+    ],
+    "faqs": [
+      { "q": "Are series updated automatically?", "a": "Yes. Both Standard and Premium include free updates for TV and VOD libraries." }
+    ]
+  },
+  {
+    "slug": "/sports/",
+    "title": "IPTV Sports Germany: Live Events & Tips (2026) | GERIPTV",
+    "metaDescription": "IPTV sports in Germany with GERIPTV: practical advice on frame rates, AntiFreeze streaming, LAN setup, and bandwidth for smooth live sports viewing.",
+    "eyebrow": "IPTV Sports",
+    "h1": "IPTV Sports in Germany: Smooth Live Events Without Buffering",
+    "heroImage": "/assets/ref/images/category-sport.webp",
+    "heroAlt": "Live football stadium setup for IPTV sports streaming",
+    "breadcrumb": [
+      { "name": "Home", "url": "/en/" },
+      { "name": "Sports", "url": "/en/sports/" }
+    ],
+    "summary": "This page covers the technical essentials for live sports over IPTV in Germany, including stable bandwidth, frame rate considerations, and wired networking. It is aimed at sports viewers who want reliable evening playback.",
+    "ctaPrimary": "View sports-ready plans",
+    "ctaPrimaryUrl": "/en/pakete/",
+    "sections": [
+      {
+        "id": "sports-bandwidth",
+        "heading": "Why does live sport require steadier bandwidth than VOD movies?",
+        "directAnswer": "Live broadcasts cannot buffer far ahead, and rapid camera movement benefits from consistent bitrates and wired Ethernet connections.",
+        "bodyHtml": "<p>For the main TV, an Ethernet cable usually eliminates Wi-Fi drops. Check detailed speed tiers on the <a href=\"/en/internetgeschwindigkeit-fuer-iptv/\">internet speed page</a> or compare Standard and Premium under <a href=\"/en/pakete/\">plans</a>.</p>"
+      }
+    ],
+    "faqs": [
+      { "q": "Is Wi-Fi good enough for live sports?", "a": "Strong 5 GHz Wi-Fi works near the router, though wired Ethernet remains the most reliable option for major live events." }
+    ]
+  },
+  {
+    "slug": "/pakete/",
+    "title": "IPTV Plans Germany: Standard & Premium 2026 | GERIPTV",
+    "metaDescription": "Compare GERIPTV plans for Germany: Standard from $13.99 and Premium from $16.99 for 1, 3, 6, or 12 months and 1 to 5 devices. Order via WhatsApp.",
+    "eyebrow": "Plans & Pricing",
+    "h1": "IPTV Plans for Germany: Standard and Premium Compared",
+    "heroImage": "/assets/ref/images/geriptv-devices-photo.webp",
+    "heroAlt": "Compatible streaming devices for GERIPTV Standard and Premium plans",
+    "breadcrumb": [
+      { "name": "Home", "url": "/en/" },
+      { "name": "Plans", "url": "/en/pakete/" }
+    ],
+    "summary": "Compare GERIPTV Standard and Premium packages for 1, 3, 6, or 12 months and 1 to 5 simultaneous devices. Built for viewers in Germany who want exact pricing upfront and fast WhatsApp ordering without forms.",
+    "ctaPrimary": "Request free trial via WhatsApp",
+    "ctaPrimaryWa": "trial",
+    "includePricing": true,
+    "sections": [
+      {
+        "id": "plan-differences",
+        "heading": "What is the difference between Standard and Premium?",
+        "directAnswer": "Standard includes +17K channels and +100K movies and shows in FHD & HD; Premium includes +33K channels, +120K movies and shows, and 4K quality.",
+        "bodyHtml": "<p>Every duration and device count includes instant activation, free updates, AntiFreeze technology, TV guide (EPG), M3U &amp; MAG format, 99% uptime servers, and worldwide access. Check compatible devices on the <a href=\"/en/geraete/\">devices page</a> or speed recommendations in the <a href=\"/en/internetgeschwindigkeit-fuer-iptv/\">internet guide</a>.</p>"
+      }
+    ],
+    "faqs": [
+      { "q": "What is the maximum number of devices per plan?", "a": "All plans support 1 to 5 simultaneous devices." },
+      { "q": "How do I place an order or request a trial?", "a": "Click any Order via WhatsApp or free-trial button to message GERIPTV directly at +1 (209) 755-9199." }
+    ]
+  },
+  {
+    "slug": "/geraete/",
+    "title": "IPTV Devices & Apps Germany: Full Overview | GERIPTV",
+    "metaDescription": "All compatible IPTV devices and apps for GERIPTV in Germany: Smart TV, Fire TV Stick, Android TV, Apple TV, Windows, Mac, MAG, Enigma2 & mobile.",
+    "eyebrow": "Devices & Apps",
+    "h1": "IPTV Devices and Apps for Every Screen in Germany",
+    "heroImage": "/assets/ref/images/geriptv-devices-photo.webp",
+    "heroAlt": "Smart TV, streaming stick, tablet, and smartphone IPTV compatibility",
+    "breadcrumb": [
+      { "name": "Home", "url": "/en/" },
+      { "name": "Devices", "url": "/en/geraete/" }
+    ],
+    "summary": "This device hub links to step-by-step setup guides for Samsung and LG Smart TVs, Amazon Fire TV Stick, Android TV, Apple TV, Windows/Mac, and MAG/Enigma2 boxes. Designed for viewers in Germany checking compatibility before or after ordering.",
+    "ctaPrimary": "View plans",
+    "ctaPrimaryUrl": "/en/pakete/",
+    "deviceHubCards": true,
+    "sections": [
+      {
+        "id": "best-device-choice",
+        "heading": "Which device is easiest for IPTV in the living room?",
+        "directAnswer": "Android/Google TV devices and current Amazon Fire TV Stick 4K models offer the widest player selection and regular app updates.",
+        "bodyHtml": "<p>Native Samsung Tizen and LG webOS apps work well if you prefer a single remote. Also review our <a href=\"/en/internetgeschwindigkeit-fuer-iptv/\">internet speed requirements</a> before picking 4K playback.</p>"
+      }
+    ],
+    "faqs": [
+      { "q": "Does GERIPTV support M3U and MAG formats?", "a": "Yes. Both Standard and Premium support M3U playlists and MAG portals." }
+    ]
+  },
+  {
+    "slug": "/geraete/smart-tv/",
+    "title": "IPTV on Smart TV: Samsung & LG Setup Guide | GERIPTV",
+    "metaDescription": "Step-by-step setup guide for IPTV on Samsung Tizen and LG webOS Smart TVs in Germany: store apps, playlist import, and network tips from GERIPTV.",
+    "eyebrow": "Device Guide · Smart TV",
+    "h1": "How to Set Up IPTV on Samsung and LG Smart TVs",
+    "heroImage": "/assets/ref/images/category-germany.webp",
+    "heroAlt": "Wall-mounted Smart TV configured for IPTV",
+    "breadcrumb": [
+      { "name": "Home", "url": "/en/" },
+      { "name": "Devices", "url": "/en/geraete/" },
+      { "name": "Smart TV", "url": "/en/geraete/smart-tv/" }
+    ],
+    "summary": "Follow these steps to install and configure a compatible IPTV player on Samsung Tizen or LG webOS Smart TVs in Germany. Built for households who prefer using their existing TV without external boxes.",
+    "ctaPrimary": "Compare plans",
+    "ctaPrimaryUrl": "/en/pakete/",
+    "sections": [
+      {
+        "id": "smart-tv-steps",
+        "heading": "How do you install an IPTV player on Samsung or LG?",
+        "directAnswer": "Open Samsung Apps or the LG Content Store, install a compatible player, and load your M3U playlist or login details.",
+        "bodyHtml": "<ol><li>Connect your TV by Ethernet or strong 5 GHz Wi-Fi.</li><li>Install a compatible player such as IBO Player, Smart IPTV, or IPTV Smarters where available for your TV model year.</li><li>Import your playlist URL and restart the app to refresh EPG listings.</li></ol><p>For older TVs without suitable store apps, see our <a href=\"/en/geraete/fire-tv-stick/\">Fire TV Stick guide</a> or check our <a href=\"/en/geraete/\">devices hub</a>.</p>"
+      }
+    ],
+    "faqs": [
+      { "q": "What if my Smart TV lacks my preferred player app?", "a": "An inexpensive HDMI streaming stick such as Fire TV Stick or Android TV unlocks wider player support." }
+    ]
+  },
+  {
+    "slug": "/geraete/fire-tv-stick/",
+    "title": "IPTV on Fire TV Stick: Full Setup Guide | GERIPTV EN",
+    "metaDescription": "Set up IPTV on Amazon Fire TV Stick in Germany: developer options, Downloader app workflow, recommended players, and 4K Wi-Fi tips by GERIPTV.",
+    "eyebrow": "Device Guide · Fire TV",
+    "h1": "How to Set Up IPTV on Amazon Fire TV Stick",
+    "heroImage": "/assets/ref/images/geriptv-devices-photo.webp",
+    "heroAlt": "Streaming stick and remote ready for Fire TV IPTV setup",
+    "breadcrumb": [
+      { "name": "Home", "url": "/en/" },
+      { "name": "Devices", "url": "/en/geraete/" },
+      { "name": "Fire TV Stick", "url": "/en/geraete/fire-tv-stick/" }
+    ],
+    "summary": "A clear walkthrough for configuring Fire OS developer options, installing Downloader, and setting up IPTV players on Amazon Fire TV Sticks. Tailored to viewers in Germany using Fire TV hardware.",
+    "ctaPrimary": "View plans",
+    "ctaPrimaryUrl": "/en/pakete/",
+    "sections": [
+      {
+        "id": "fire-tv-steps",
+        "heading": "How do you enable developer options on Fire TV Stick?",
+        "directAnswer": "Open Settings > My Fire TV > About, select your device name, and click the OK button seven times rapidly.",
+        "bodyHtml": "<ol><li>Install the free Downloader app from the Amazon Appstore.</li><li>Allow Downloader under Developer Options > Install Unknown Apps only for trusted sources.</li><li>Delete temporary APK files after installing to free stick storage.</li></ol><p>Check our <a href=\"/en/internetgeschwindigkeit-fuer-iptv/\">speed guide</a> for 4K Wi-Fi tips or return to the <a href=\"/en/geraete/\">device overview</a>.</p>"
+      }
+    ],
+    "faqs": [
+      { "q": "Do I need a 4K Fire TV Stick?", "a": "Older sticks handle HD/FHD fine, while 4K and 4K Max models feel faster and support modern 4K streams." }
+    ]
+  },
+  {
+    "slug": "/geraete/android-tv/",
+    "title": "IPTV on Android TV & Google TV Setup Guide | GERIPTV",
+    "metaDescription": "Configure IPTV on Android TV, Google TV, and Android phones in Germany: Play Store players, TiviMate setup, hardware decoding, and GERIPTV tips.",
+    "eyebrow": "Device Guide · Android",
+    "h1": "How to Set Up IPTV on Android TV and Google TV",
+    "heroImage": "/assets/ref/images/geriptv-device-experience.webp",
+    "heroAlt": "Android TV streaming setup for living rooms",
+    "breadcrumb": [
+      { "name": "Home", "url": "/en/" },
+      { "name": "Devices", "url": "/en/geraete/" },
+      { "name": "Android TV", "url": "/en/geraete/android-tv/" }
+    ],
+    "summary": "Learn how to install IPTV players directly from the Google Play Store on Android TV, Google TV boxes, and smartphones. Written for users in Germany seeking fast remote-friendly navigation.",
+    "ctaPrimary": "Compare plans",
+    "ctaPrimaryUrl": "/en/pakete/",
+    "sections": [
+      {
+        "id": "android-steps",
+        "heading": "How do you configure IPTV on Android TV?",
+        "directAnswer": "Download TiviMate, IPTV Smarters Pro, XCIPTV, or VLC from Google Play, enter your M3U or login details, and enable hardware decoding.",
+        "bodyHtml": "<p>Explore more options in our <a href=\"/en/geraete/\">devices overview</a> and review <a href=\"/en/pakete/\">Standard and Premium pricing</a>.</p>"
+      }
+    ],
+    "faqs": [
+      { "q": "Can I use the same login on Android TV and phone?", "a": "Yes. To stream on both at the same time, select a 2+ device plan." }
+    ]
+  },
+  {
+    "slug": "/geraete/apple-tv/",
+    "title": "IPTV on Apple TV, iPhone & iPad Setup | GERIPTV (EN)",
+    "metaDescription": "Set up IPTV on Apple TV 4K (tvOS), iPhone, and iPad in Germany using official App Store players, AirPlay options, and Ethernet tips from GERIPTV.",
+    "eyebrow": "Device Guide · Apple",
+    "h1": "How to Use IPTV on Apple TV, iPhone and iPad",
+    "heroImage": "/assets/ref/images/geriptv-devices-photo.webp",
+    "heroAlt": "Apple devices ready for IPTV streaming",
+    "breadcrumb": [
+      { "name": "Home", "url": "/en/" },
+      { "name": "Devices", "url": "/en/geraete/" },
+      { "name": "Apple TV", "url": "/en/geraete/apple-tv/" }
+    ],
+    "summary": "Instructions for setting up official App Store IPTV players on Apple TV, iPhone, and iPad. Intended for Apple households in Germany looking for clean tvOS and iOS playback.",
+    "ctaPrimary": "View plans",
+    "ctaPrimaryUrl": "/en/pakete/",
+    "sections": [
+      {
+        "id": "apple-steps",
+        "heading": "How do you load IPTV playlists on Apple TV?",
+        "directAnswer": "Install an App Store player such as IPTV Smarters, GSE Smart IPTV, or VLC and paste your M3U URL or credentials carefully.",
+        "bodyHtml": "<p>For Apple TV 4K, Ethernet keeps UHD playback steady. See <a href=\"/en/internetgeschwindigkeit-fuer-iptv/\">bandwidth recommendations</a> and our <a href=\"/en/geraete/\">devices hub</a>.</p>"
+      }
+    ],
+    "faqs": [
+      { "q": "Does AirPlay work from iPhone to TV?", "a": "Yes, when supported by the app and TV. Native Apple TV apps stay steadier for long 4K sessions." }
+    ]
+  },
+  {
+    "slug": "/geraete/windows-mac/",
+    "title": "IPTV on Windows PC & Mac Setup Guide | GERIPTV (EN)",
+    "metaDescription": "Play IPTV playlists on Windows 11, Windows 10, and macOS in Germany using VLC Media Player, Kodi, and desktop apps with smooth playback tips.",
+    "eyebrow": "Device Guide · Desktop",
+    "h1": "How to Watch IPTV on Windows PC and Mac",
+    "heroImage": "/assets/ref/images/category-cinema.webp",
+    "heroAlt": "Desktop screen playing IPTV streams",
+    "breadcrumb": [
+      { "name": "Home", "url": "/en/" },
+      { "name": "Devices", "url": "/en/geraete/" },
+      { "name": "Windows & Mac", "url": "/en/geraete/windows-mac/" }
+    ],
+    "summary": "Set up IPTV on Windows PCs or Macs using free players like VLC and Kodi. Written for users in Germany watching in a home office or while traveling.",
+    "ctaPrimary": "Compare plans",
+    "ctaPrimaryUrl": "/en/pakete/",
+    "sections": [
+      {
+        "id": "desktop-steps",
+        "heading": "How do you open an M3U playlist in VLC?",
+        "directAnswer": "Open VLC, show the playlist view or choose Open Network Stream, and paste your M3U URL.",
+        "bodyHtml": "<p>For full EPG navigation on desktop, Kodi's official PVR IPTV Simple Client add-on works well. Visit our <a href=\"/en/geraete/\">device hub</a> or <a href=\"/en/pakete/\">plans page</a> next.</p>"
+      }
+    ],
+    "faqs": [
+      { "q": "Do I need a powerful PC for HD streaming?", "a": "No. Standard laptops decode HD and Full HD effortlessly using hardware acceleration." }
+    ]
+  },
+  {
+    "slug": "/geraete/mag-enigma2/",
+    "title": "IPTV on MAG Box, Enigma2 & Formuler Guide | GERIPTV",
+    "metaDescription": "Set up IPTV on MAG set-top boxes, Enigma2 receivers, and Formuler hardware in Germany with MAC activation, portal URLs, and wired Ethernet tips.",
+    "eyebrow": "Device Guide · Receiver",
+    "h1": "How to Configure IPTV on MAG Box and Enigma2 Receivers",
+    "heroImage": "/assets/ref/images/category-germany.webp",
+    "heroAlt": "Set-top box and Smart TV receiver setup",
+    "breadcrumb": [
+      { "name": "Home", "url": "/en/" },
+      { "name": "Devices", "url": "/en/geraete/" },
+      { "name": "MAG & Enigma2", "url": "/en/geraete/mag-enigma2/" }
+    ],
+    "summary": "A practical guide for activating MAG portals and configuring Enigma2 or Formuler receivers. Built for viewers in Germany who prefer a dedicated set-top box and remote.",
+    "ctaPrimary": "View plans",
+    "ctaPrimaryUrl": "/en/pakete/",
+    "sections": [
+      {
+        "id": "mag-steps",
+        "heading": "How do you activate a MAG box?",
+        "directAnswer": "Connect via Ethernet, note the MAC address printed underneath (usually starting with 00:1A:79), and enter the portal URL in system settings.",
+        "bodyHtml": "<p>Both Standard and Premium plans explicitly include MAG and M3U format support. Review all plan options under <a href=\"/en/pakete/\">GERIPTV plans</a> and <a href=\"/en/geraete/\">devices</a>.</p>"
+      }
+    ],
+    "faqs": [
+      { "q": "Is MAG format supported on both plans?", "a": "Yes, both Standard and Premium support M3U and MAG formats." }
+    ]
+  },
+  {
+    "slug": "/internetgeschwindigkeit-fuer-iptv/",
+    "title": "IPTV Internet Speed Guide: HD & 4K Mbps | GERIPTV EN",
+    "metaDescription": "Recommended internet speeds for IPTV in Germany: realistic Mbps benchmarks for SD, HD, Full HD, 4K, multi-device homes, and LAN vs Wi-Fi tips.",
+    "eyebrow": "Network & Speed",
+    "h1": "Internet Speed for IPTV: Benchmarks from HD to 4K",
+    "heroImage": "/assets/ref/images/geriptv-devices-photo.webp",
+    "heroAlt": "Streaming hardware for testing IPTV internet speed",
+    "breadcrumb": [
+      { "name": "Home", "url": "/en/" },
+      { "name": "Internet Speed", "url": "/en/internetgeschwindigkeit-fuer-iptv/" }
+    ],
+    "summary": "Realistic Mbps guidelines for buffer-free IPTV streaming in SD, HD, Full HD, and 4K, plus LAN vs. Wi-Fi tips for homes with 1 to 5 devices. Aimed at households in Germany.",
+    "ctaPrimary": "Check plans",
+    "ctaPrimaryUrl": "/en/pakete/",
+    "sections": [
+      {
+        "id": "speed-table",
+        "heading": "How many Mbps do you need for HD, Full HD and 4K IPTV?",
+        "directAnswer": "Official minimums from Netflix and YouTube start at 3–5 Mbps for HD/FHD and 15–20 Mbps for 4K; live IPTV runs more reliably with higher headroom.",
+        "bodyHtml": "<div class=\"matrix-table-wrap\"><table class=\"matrix-table\"><thead><tr><th>Quality</th><th>Netflix / YouTube Min</th><th>Live IPTV Headroom (1 Device)</th><th>2–3 Concurrent Streams</th></tr></thead><tbody><tr><td>SD (480p)</td><td>~1 Mbps</td><td>5 Mbps</td><td>16 Mbps</td></tr><tr><td>HD (720p)</td><td>2.5–3 Mbps</td><td>10 Mbps</td><td>25–30 Mbps</td></tr><tr><td>Full HD (1080p)</td><td>5 Mbps</td><td>20 Mbps</td><td>50 Mbps</td></tr><tr><td>4K UHD (2160p)</td><td>15–20 Mbps</td><td>35–50 Mbps</td><td>100 Mbps+</td></tr></tbody></table></div><p>Measure your actual line using the official <a href=\"https://www.breitbandmessung.de/\" target=\"_blank\" rel=\"noopener noreferrer\">Bundesnetzagentur Breitbandmessung</a>, and compare player setup guides on our <a href=\"/en/geraete/\">devices hub</a>.</p>"
+      }
+    ],
+    "faqs": [
+      { "q": "Is a 50 Mbps connection enough?", "a": "Yes, a steady 50 Mbps connection comfortably runs one 4K stream or two to three Full HD streams." }
+    ]
+  },
+  {
+    "slug": "/services/",
+    "title": "IPTV Services Germany: Support & Setup 2026 | GERIPTV",
+    "metaDescription": "Overview of GERIPTV services in Germany: instant activation, M3U & MAG formats, free updates, AntiFreeze technology, EPG, and WhatsApp support.",
+    "eyebrow": "Our Services",
+    "h1": "GERIPTV Services for a Smooth Setup in Germany",
+    "heroImage": "/assets/ref/images/geriptv-devices-photo.webp",
+    "heroAlt": "Supported devices and setup guidance for GERIPTV",
+    "breadcrumb": [
+      { "name": "Home", "url": "/en/" },
+      { "name": "Services", "url": "/en/services/" }
+    ],
+    "summary": "A clear overview of what comes with every GERIPTV plan, from instant activation and M3U/MAG delivery to direct WhatsApp assistance. Written for prospective subscribers in Germany.",
+    "ctaPrimary": "Ask via WhatsApp",
+    "ctaPrimaryWa": "general",
+    "sections": [
+      {
+        "id": "service-list",
+        "heading": "What is included with every GERIPTV plan?",
+        "directAnswer": "Instant activation, free TV and VOD updates, AntiFreeze technology, TV guide (EPG), M3U and MAG format, 99% uptime servers, and worldwide access.",
+        "bodyHtml": "<p>Explore exact 1–5 device pricing on <a href=\"/en/pakete/\">plans</a> or browse step-by-step instructions inside <a href=\"/en/geraete/\">devices</a>.</p>"
+      }
+    ],
+    "faqs": [
+      { "q": "Is there a ticket system or contact form?", "a": "No. All inquiries, trials, and orders are handled directly via WhatsApp." }
+    ]
+  },
+  {
+    "slug": "/faq/",
+    "title": "IPTV FAQ Germany: Common Questions & Help | GERIPTV",
+    "metaDescription": "Answers to common questions about GERIPTV in Germany: plans, pricing, 1–5 devices, EPG, free trials, M3U/MAG formats, and direct WhatsApp support.",
+    "eyebrow": "FAQ",
+    "h1": "IPTV FAQ Germany: Clear Answers About GERIPTV",
+    "breadcrumb": [
+      { "name": "Home", "url": "/en/" },
+      { "name": "FAQ", "url": "/en/faq/" }
+    ],
+    "summary": "Quick answers to the most frequent questions covering GERIPTV plans, devices, free trials, speeds, and WhatsApp ordering. Designed for visitors in Germany comparing options before starting.",
+    "ctaPrimary": "Ask on WhatsApp",
+    "ctaPrimaryWa": "general",
+    "sections": [
+      {
+        "id": "faq-more",
+        "heading": "Where can you find detailed setup guides?",
+        "directAnswer": "Visit our device sub-pages for step-by-step tutorials and check the plans page for full 1 to 5 device pricing.",
+        "bodyHtml": "<p>Go directly to <a href=\"/en/pakete/\">GERIPTV plans</a> or <a href=\"/en/geraete/\">devices and apps</a>. For in-depth German articles, visit the <a href=\"/blog/\">German blog</a>.</p>"
+      }
+    ],
+    "faqs": [
+      { "q": "What separates Standard from Premium?", "a": "Standard offers +17K channels and +100K VOD in FHD & HD from $13.99/mo. Premium offers +33K channels and +120K VOD including 4K from $16.99/mo." },
+      { "q": "How many devices can connect simultaneously?", "a": "Plans support 1 to 5 simultaneous devices." },
+      { "q": "How do I order or request a free trial?", "a": "Use any WhatsApp button to message +1 (209) 755-9199 with a pre-filled request." },
+      { "q": "Is there a contact form or email support?", "a": "No. WhatsApp is our sole active contact, support, and ordering channel." },
+      { "q": "Which formats are supported?", "a": "M3U playlists and MAG format are included on both plans." }
+    ]
+  },
+  {
+    "slug": "/ueber-uns/",
+    "title": "About GERIPTV: Information for Germany 2026 | GERIPTV",
+    "metaDescription": "Learn about GERIPTV for Germany: our Standard and Premium plans, consistent entity details, contact channel, and focus on clear setup guides.",
+    "eyebrow": "About Us",
+    "h1": "About GERIPTV: Clear Plans and Guides for Germany",
+    "breadcrumb": [
+      { "name": "Home", "url": "/en/" },
+      { "name": "About", "url": "/en/ueber-uns/" }
+    ],
+    "summary": "This page introduces GERIPTV as an organization serving Germany and lists our official entity details consistently across the site. Helpful for visitors verifying who operates geriptv.online.",
+    "ctaPrimary": "Contact via WhatsApp",
+    "ctaPrimaryWa": "general",
+    "sections": [
+      {
+        "id": "entity-facts",
+        "heading": "What does GERIPTV offer?",
+        "directAnswer": "GERIPTV provides two straightforward IPTV plans (Standard and Premium) plus setup guides focused on Germany.",
+        "bodyHtml": "<dl class=\"spec-dl-grid\"><div class=\"spec-dl-item\"><dt>Organization</dt><dd>GERIPTV</dd></div><div class=\"spec-dl-item\"><dt>Website</dt><dd>https://geriptv.online</dd></div><div class=\"spec-dl-item\"><dt>Target Market</dt><dd>Germany (de-DE / en)</dd></div><div class=\"spec-dl-item\"><dt>WhatsApp / Phone</dt><dd>+1 (209) 755-9199</dd></div><div class=\"spec-dl-item\"><dt>Email (Notice)</dt><dd>contact@truwavetv.com</dd></div><div class=\"spec-dl-item\"><dt>Active Support</dt><dd>WhatsApp only</dd></div></dl><p class=\"updated-stamp-7c\">Browse <a href=\"/en/pakete/\">plans</a> or <a href=\"/en/geraete/\">devices</a>.</p>"
+      }
+    ],
+    "faqs": [
+      { "q": "What is the fastest way to reach GERIPTV?", "a": "Message GERIPTV directly on WhatsApp at +1 (209) 755-9199." }
+    ]
+  },
+  {
+    "slug": "/kontakt/",
+    "title": "GERIPTV Contact: Direct WhatsApp Support | English",
+    "metaDescription": "Reach GERIPTV directly via WhatsApp (+1 (209) 755-9199) for questions, free trials, and plan orders in Germany. No contact form, direct chat support.",
+    "eyebrow": "Contact",
+    "h1": "Contact GERIPTV: Direct Support via WhatsApp",
+    "breadcrumb": [
+      { "name": "Home", "url": "/en/" },
+      { "name": "Contact", "url": "/en/kontakt/" }
+    ],
+    "summary": "Reach GERIPTV directly via WhatsApp for general questions, free trials, or Standard and Premium orders. Designed for visitors in Germany who want fast chat answers.",
+    "ctaPrimary": "Start WhatsApp Chat",
+    "ctaPrimaryWa": "general",
+    "sections": [
+      {
+        "id": "contact-channels",
+        "heading": "Which contact channel does GERIPTV use?",
+        "directAnswer": "WhatsApp (+1 (209) 755-9199) is the sole active contact, support, and ordering channel.",
+        "bodyHtml": "<div class=\"sub-grid-3\"><div class=\"feature-card\"><h3>General Question</h3><p>Ask about device compatibility or plan options.</p><a class=\"btn btn-navy btn-block-7c\" href=\"WA_GENERAL\" rel=\"noopener noreferrer\">Ask on WhatsApp</a></div><div class=\"feature-card\"><h3>Free Trial</h3><p>Test playback stability on your own connection first.</p><a class=\"btn btn-gold btn-block-7c\" href=\"WA_TRIAL\" rel=\"noopener noreferrer\">Trial via WhatsApp</a></div><div class=\"feature-card\"><h3>Choose a Plan</h3><p>Review 1–12 month durations for 1 to 5 devices.</p><a class=\"btn btn-outline btn-block-7c\" href=\"/en/pakete/\">View plans</a></div></div>"
+      }
+    ],
+    "faqs": [
+      { "q": "What should I include in my WhatsApp message?", "a": "Mention your device (Smart TV, Fire TV Stick, Apple TV, etc.), preferred format (M3U or MAG), and device count (1 to 5)." }
+    ]
+  },
+  {
+    "slug": "/impressum/",
+    "title": "Legal Notice & Imprint 2026 | GERIPTV Germany (EN)",
+    "metaDescription": "Legal notice and official contact details for GERIPTV (geriptv.online) serving Germany, including WhatsApp/phone, email notice, and brand ownership.",
+    "eyebrow": "Legal",
+    "h1": "Legal Notice for GERIPTV (geriptv.online)",
+    "breadcrumb": [
+      { "name": "Home", "url": "/en/" },
+      { "name": "Legal Notice", "url": "/en/impressum/" }
+    ],
+    "summary": "Official brand and contact disclosures for geriptv.online. Intended for visitors and authorities verifying the operating organization.",
+    "sections": [
+      {
+        "id": "imprint-info",
+        "heading": "Operator Details",
+        "directAnswer": "GERIPTV (geriptv.online) is the responsible organization for this website.",
+        "bodyHtml": "<dl class=\"spec-dl-grid\"><div class=\"spec-dl-item\"><dt>Organization</dt><dd>GERIPTV</dd></div><div class=\"spec-dl-item\"><dt>Domain</dt><dd>https://geriptv.online</dd></div><div class=\"spec-dl-item\"><dt>WhatsApp / Phone</dt><dd>+1 (209) 755-9199</dd></div><div class=\"spec-dl-item\"><dt>Email (Notice)</dt><dd>contact@truwavetv.com</dd></div></dl><p class=\"updated-stamp-7c\">See <a href=\"/en/kontakt/\">WhatsApp contact</a> and <a href=\"/en/datenschutz/\">privacy policy</a>.</p>"
+      }
+    ]
+  },
+  {
+    "slug": "/datenschutz/",
+    "title": "Privacy Policy & Data Notices | GERIPTV Germany (EN)",
+    "metaDescription": "Privacy policy for GERIPTV (geriptv.online) serving Germany: static delivery, temporary server security logs, and external WhatsApp redirect details.",
+    "eyebrow": "Legal",
+    "h1": "Privacy Policy for geriptv.online",
+    "breadcrumb": [
+      { "name": "Home", "url": "/en/" },
+      { "name": "Privacy", "url": "/en/datenschutz/" }
+    ],
+    "summary": "Explains what technical data is processed when browsing geriptv.online and how external WhatsApp links work. Applies to all visitors.",
+    "sections": [
+      {
+        "id": "privacy-info",
+        "heading": "What data does this website process?",
+        "directAnswer": "geriptv.online runs as a lightweight static website with no contact forms.",
+        "bodyHtml": "<p>Standard server security logs may temporarily record technical request data. Clicking a WhatsApp button takes you to WhatsApp (wa.me), where WhatsApp's own privacy terms apply. See also <a href=\"/en/impressum/\">legal notice</a> and <a href=\"/en/agb/\">terms</a>.</p>"
+      }
+    ]
+  },
+  {
+    "slug": "/agb/",
+    "title": "Terms and Conditions (AGB) 2026 | GERIPTV Germany (EN)",
+    "metaDescription": "Terms and conditions for GERIPTV (geriptv.online): overview of Standard and Premium plans, durations, 1–5 devices, and WhatsApp communication.",
+    "eyebrow": "Legal",
+    "h1": "Terms and Conditions for GERIPTV Plans",
+    "breadcrumb": [
+      { "name": "Home", "url": "/en/" },
+      { "name": "Terms", "url": "/en/agb/" }
+    ],
+    "summary": "Summary of terms governing GERIPTV Standard and Premium packages, durations, and WhatsApp inquiries. Written for all visitors and subscribers.",
+    "sections": [
+      {
+        "id": "terms-info",
+        "heading": "What do the terms cover?",
+        "directAnswer": "All selections refer to Standard or Premium, 1/3/6/12 month durations, and 1 to 5 concurrent devices listed on /en/pakete/.",
+        "bodyHtml": "<p>Inquiries and free trials are arranged via WhatsApp (+1 (209) 755-9199). Users ensure compatible hardware and adequate internet speeds per our <a href=\"/en/geraete/\">devices page</a> and <a href=\"/en/internetgeschwindigkeit-fuer-iptv/\">speed guide</a>.</p>"
+      }
+    ]
+  }
+]

@@ -1,0 +1,212 @@
+{
+  "corePages": [
+    {
+      "page": "/",
+      "keyword": "iptv deutschland / iptv germany / iptv anbieter / german iptv / iptv in germany",
+      "evidence": "reference-main-keywords.csv (2.400/Mo deutschland, 2.400/Mo germany, 2.400/Mo german, 1.900/Mo german iptv, 320/Mo iptv anbieter deutschland) + Semrush Keyword Gap Missing ('iptv anbieter' 8.1K, 'ip tv anbieter' 2.9K, 'iptv provider' 480, 'iptv-anbieter' 480, 'provider iptv' 320) + Live-Suche",
+      "competitors": "german4k.c... (#1 iptv anbieter), mein-iptv-a... (#2), germanyiptv... (#5), kaufeniptv.tv (#39), iptv-anbieter.info, waipu.tv, zattoo.com, geriptv.com (#3 germany, #7 deutschland, 0 für iptv anbieter)",
+      "gaps": "Referenzseite geriptv.com blockiert AI-Crawler per robots.txt (GPTBot, ClaudeBot, Google-Extended, CCBot), hat kein llms.txt (404), verlinkt auf defekte 404-Seite (/internetgeschwindigkeit-fuer-iptv/), wechselt H1 per Karussell aus dem DOM, mischt DE/EN-Texte und fehlt im Semrush Gap bei 'iptv anbieter' komplett.",
+      "howAddressed": "Statische, extrem schnelle de-DE-Startseite mit festem H1, klarem AEO-Kurzüberblick, einheitlichem Standard/Premium-Switcher (Section 7C), dedizierter AI-Citation-Sektion mit echtem <dl>-Raster (Section 6E), offenem robots.txt inkl. OAI-SearchBot, llms.txt, repariertem Geschwindigkeits-Ratgeber und sauberem Organization/WebSite/WebPage/Service/FAQPage-Schema."
+    },
+    {
+      "page": "/pakete/",
+      "keyword": "ip tv kaufen / iptv-abonnement / iptv pakete deutschland",
+      "evidence": "Semrush Keyword Gap Missing ('ip tv kaufen' 480, KD 56, CPC 1.18; 'iptv-abonnement' 110, KD 30) + reference-main-keywords.csv ('televizo premium kosten' 90 -> /pakete/)",
+      "competitors": "kaufeniptv.tv (#1 ip tv kaufen), german4k.c... (#2), mein-iptv-a... (#1 iptv-abonnement), germanyiptv... (#2)",
+      "gaps": "geriptv.com nennt 4 Tarife mit inkonsistenter Bezeichnung (BASIC/STANDARD/PLUS/VIP/Ultimate), erfordert einen umständlichen 2-Schritt-Anfragebogen ohne direkte WhatsApp-Buchung pro Kombination und hat kein klares Standard/Premium-Offer-Schema.",
+      "howAddressed": "Einheitliche Tarifseite mit genau einem Standard/Premium-Switcher (1–5 Geräte, 1/3/6/12 Monate), direktem WhatsApp-Bestelllink pro Kombination, exakter Offer/Service-JSON-LD-Struktur, Kaufkriterien-Tabelle und transparenter FAQ."
+    },
+    {
+      "page": "/live-tv/",
+      "keyword": "iptv live tv deutschland / tv from germany",
+      "evidence": "reference-main-keywords.csv ('tv from germany' 2.900/Mo, geriptv.com #14) + Live-Suche",
+      "competitors": "Offizielle Streaming-Dienste (waipu.tv, Zattoo, Joyn, MagentaTV) sowie geriptv.com/live-tv/",
+      "gaps": "geriptv.com liefert nur knappe Überblickskarten ohne strukturierte AEO-Antworten zu EPG, Umschaltzeiten, HD/FHD/4K-Unterschieden und Senderkategorien.",
+      "howAddressed": "Ausführliche Live-TV-Seite mit direkter Kurzantwort, Vergleichstabelle Standard vs. Premium (+17.000 vs. +33.000 Sender), EPG- und Bildqualitäts-Hinweisen, internen Links zu /pakete/, /sports/ und /geraete/ sowie FAQPage-Schema."
+    },
+    {
+      "page": "/movies/",
+      "keyword": "iptv filme deutschland / vod streaming",
+      "evidence": "Referenz-Seitenstruktur (/movies/) + Live-Suche",
+      "competitors": "Streaming-Ratgeber, geriptv.com/movies/",
+      "gaps": "Wenig Informationsdichte zu Bildauflösung (FHD vs. 4K), Untertiteln, Tonspuren und Bandbreitenbedarf für Filme auf Abruf.",
+      "howAddressed": "Klare VOD-Übersichtsseite (+100.000 Standard / +120.000 Premium Filme & Serien), Bandbreitenhinweise, Geräte-Kompatibilität und direkte Querverweise zu /series/, /internetgeschwindigkeit-fuer-iptv/ und /pakete/."
+    },
+    {
+      "page": "/series/",
+      "keyword": "iptv serien deutschland / staffeln on demand",
+      "evidence": "Referenz-Seitenstruktur (/series/)",
+      "competitors": "geriptv.com/series/ und allgemeine Streaming-Guides",
+      "gaps": "Fehlende Erklärungen zur Episoden-Navigation, Mehrsprachigkeit, Familiennutzung auf mehreren Geräten und Player-Komfortfunktionen.",
+      "howAddressed": "Dedizierte Serien-Seite mit klarem Nutzen für Mehrpersonenhaushalte, Multi-Device-Planung (1–5 Geräte), App-Hinweisen und Verlinkung auf relevante Blog-Beiträge."
+    },
+    {
+      "page": "/sports/",
+      "keyword": "iptv sport / iptv sport deutschland / german tv sky",
+      "evidence": "reference-main-keywords.csv ('iptv sport' 140/Mo, geriptv.com #17; 'german tv sky' 110/Mo, geriptv.com #49) + Live-Suche",
+      "competitors": "kicker, sky.de, dazn.com, iptv-anbieter.info, geriptv.com/sports/",
+      "gaps": "geriptv.com geht kaum auf echte Bildraten (50/60 FPS), Latenz bei Live-Spielen, LAN-Pflicht und die rechtliche Abgrenzung lizenzierter Sportangebote ein.",
+      "howAddressed": "Praxisnahe Sport-Seite mit 50/60-FPS- und Bandbreiten-Tabelle, Tipps gegen Pufferzeiten bei Live-Events, ehrlicher rechtlicher Einordnung (Verweis auf UrhG-Ratgeber) und FAQPage-Schema."
+    },
+    {
+      "page": "/geraete/ (+ 6 Sub-Pages)",
+      "keyword": "iptv geraete apps deutschland / iptv smart tv / fire tv stick / android tv / apple tv / windows mac / mag",
+      "evidence": "Referenz-Seitenstruktur (/geraete/) + Live-Suche (troypoint, ott-genuss, samsung/lg/kodi docs)",
+      "competitors": "ott-genuss.de, smooiptv.com, troypoint.com, geriptv.com/geraete/",
+      "gaps": "Auf geriptv.com ist /geraete/ nur eine flache Kachel-Übersicht; echte Schritt-für-Schritt-Guides für einzelne Geräte fehlen als eigene Hub-Unterseiten.",
+      "howAddressed": "Geräte-Hub plus 6 vollwertige Unterseiten (smart-tv, fire-tv-stick, android-tv, apple-tv, windows-mac, mag-enigma2) jeweils mit WebPage-Schema, BreadcrumbList, AEO-Zusammenfassung, Schritt-für-Schritt-Anleitung, FAQ und 2+ internen Links."
+    },
+    {
+      "page": "/internetgeschwindigkeit-fuer-iptv/",
+      "keyword": "internetgeschwindigkeit fuer iptv / bandbreite 4k streaming",
+      "evidence": "Referenz-Homepage verlinkt auf diese URL, liefert aber HTTP 404! Offizielle Netflix-/YouTube-/Bundesnetzagentur-Werte.",
+      "competitors": "bundesnetzagentur.de, breitbandmessung.de, help.netflix.com, wieistmeineip.de, geriptv.com (404)",
+      "gaps": "Kritischer technischer Fehler auf geriptv.com — totes Linkziel direkt auf der Startseite.",
+      "howAddressed": "Vollwertiger Technik-Ratgeber mit offiziellen Bandbreiten-Richtwerten (Netflix/YouTube), Praxis-Puffer für Haushalte mit 1–5 Geräten, LAN-vs.-WLAN-Vergleich, FRITZ!Box-Tipps und Verweis auf die Bundesnetzagentur-Breitbandmessung."
+    },
+    {
+      "page": "/services/",
+      "keyword": "iptv services deutschland / einrichtungshilfe support",
+      "evidence": "Referenz-Seitenstruktur (/services/)",
+      "competitors": "geriptv.com/services/",
+      "gaps": "Allgemeine Floskeln statt konkreter Prozessbeschreibung für Aktivierung, M3U/MAG-Format, EPG-Einrichtung und WhatsApp-Hilfe.",
+      "howAddressed": "Klare Service-Seite mit realen Leistungsbausteinen passend zu Standard & Premium, Ablauf in 4 Schritten und direktem WhatsApp-Support-Button."
+    },
+    {
+      "page": "/faq/",
+      "keyword": "iptv faq deutschland",
+      "evidence": "Referenz-Seitenstruktur (/faq/)",
+      "competitors": "geriptv.com/faq/, iptv-anbieter.info",
+      "gaps": "Viele Fragen auf geriptv.com bleiben vage; wichtige Themen wie Urheberrecht, Testzugänge, Multi-Device und WhatsApp-Bestellablauf fehlen kompakt.",
+      "howAddressed": "Strukturierte FAQ-Zentrale mit 14 echten, präzisen Q&A-Einträgen, thematischer Gruppierung, direkter Antwort zuerst und synchronem FAQPage-Schema."
+    },
+    {
+      "page": "/ueber-uns/ & /kontakt/ & Rechtliches",
+      "keyword": "ueber geriptv / geriptv kontakt",
+      "evidence": "Referenz-Seitenstruktur (/ueber-uns/, /kontakt/, /datenschutz/, /agb/, /impressum/)",
+      "competitors": "geriptv.com",
+      "gaps": "Auf geriptv.com gibt es inkonsistente Kontaktangaben (support@geriptv.com vs. onesatiptv@gmail.com + UK-Nummer) und ein klassisches Anfrageformular.",
+      "howAddressed": "Konsistente Entitätsdaten über Über-uns, Footer, Impressum und Organization-Schema (GERIPTV, contact@truwavetv.com, +1 (209) 755-9199, WhatsApp als einziger Kontakt-/Support-Kanal ohne Formular oder mailto-Link)."
+    }
+  ],
+  "mirroredPosts": [
+    {
+      "refTitle": "IPTV in Germany: A 2026 Guide to Plans, Devices and 4K",
+      "refUrl": "https://geriptv.com/iptv-germany-subscription-setup-guide/",
+      "refLang": "EN",
+      "ourSlug": "iptv-in-deutschland-pakete-geraete-4k-guide",
+      "keyword": "iptv deutschland pakete geraete 4k guide",
+      "gaps": "Auf geriptv.com englischsprachig auf einer deutschen Domain; wenig Vergleich zwischen Standard/Premium und konkreten Bandbreitenquellen.",
+      "howAddressed": "Vollständig auf Deutsch (de-DE) neu formuliert, mit Bandbreiten-Tabelle (Netflix/YouTube), klarem Geräte-Check und Verweis auf /pakete/."
+    },
+    {
+      "refTitle": "IPTV Europa: Fernsehen für mehrsprachige Haushalte mit GER IPTV",
+      "refUrl": "https://geriptv.com/iptv-europa-mehrsprachige-haushalte/",
+      "refLang": "DE",
+      "ourSlug": "iptv-europa-mehrsprachige-haushalte-guide",
+      "keyword": "iptv europa mehrsprachige haushalte",
+      "gaps": "Keine konkreten Hinweise zu Tonspuren, Untertiteln und Player-Spracheinstellungen.",
+      "howAddressed": "Praxisnahe Anleitung für mehrsprachige Haushalte inkl. Tonspur-Wahl, Untertitel-Unterstützung und EPG-Zeitzonen."
+    },
+    {
+      "refTitle": "IPTV auf mehreren Geräten: Zwei Fernseher und Multiroom richtig planen",
+      "refUrl": "https://geriptv.com/iptv-mehrere-geraete-zwei-fernseher-multiroom/",
+      "refLang": "DE",
+      "ourSlug": "iptv-mehrere-geraete-multiroom-planen",
+      "keyword": "iptv mehrere geraete multiroom",
+      "gaps": "Keine klare Kosten-Matrix für 2 bis 5 parallele Geräte und kein Bandbreiten-Rechner.",
+      "howAddressed": "Reale 1–5-Geräte-Planung passend zu unseren Standard/Premium-Tabellen inkl. gleichzeitiger Bandbreiten-Anforderung."
+    },
+    {
+      "refTitle": "IPTV Abo: Laufzeit, Kosten und Verbindungen richtig wählen",
+      "refUrl": "https://geriptv.com/iptv-abo-laufzeit-kosten-verbindungen/",
+      "refLang": "DE",
+      "ourSlug": "iptv-abo-laufzeit-kosten-verbindungen-ratgeber",
+      "keyword": "iptv abo laufzeit kosten verbindungen",
+      "gaps": "Unklare Verknüpfung zu inkonsistenten 4-Tier-Namen auf der Referenzseite.",
+      "howAddressed": "Transparente Gegenüberstellung von 1, 3, 6 und 12 Monaten sowie Monatsäquivalenten nach Section 7C."
+    },
+    {
+      "refTitle": "IPTV Germany App Setup Guide M3U, Provider Logins and Switching Between IPTV Players",
+      "refUrl": "https://geriptv.com/iptv-germany-app-setup-guide-m3u-provider-logins-and-switching-between-iptv-players/",
+      "refLang": "EN",
+      "ourSlug": "iptv-app-einrichtung-m3u-login-player-wechsel",
+      "keyword": "iptv app einrichtung m3u login wechseln",
+      "gaps": "Auf geriptv.com nur auf Englisch; fehlende Sicherheitshinweise zum Schutz von Zugangsdaten.",
+      "howAddressed": "Deutschsprachiger Setup-Guide zu M3U-URL, Xtream-Codes-Login, MAG-Portal und sicherem Player-Wechsel."
+    },
+    {
+      "refTitle": "Fernsehen ohne Kabelanschluss So nutzt du IPTV in Deutschland",
+      "refUrl": "https://geriptv.com/fernsehen-ohne-kabelanschluss-so-nutzt-du-iptv-in-deutschland/",
+      "refLang": "DE",
+      "ourSlug": "fernsehen-ohne-kabelanschluss-iptv-deutschland",
+      "keyword": "fernsehen ohne kabelanschluss deutschland",
+      "gaps": "Kaum Bezug zum abgeschafften Nebenkostenprivileg (seit 1. Juli 2024) und fehlende Quellen.",
+      "howAddressed": "Faktenbasierter Umstiegsratgeber mit Verweisen auf Verbraucherzentrale und Bundesnetzagentur."
+    },
+    {
+      "refTitle": "How to Install IPTV on Samsung Smart TV in Germany 2026 Complete Tizen Setup Guide",
+      "refUrl": "https://geriptv.com/how-to-install-iptv-on-samsung-smart-tv-in-germany-2026-complete-tizen-setup-guide/",
+      "refLang": "EN",
+      "ourSlug": "iptv-samsung-smart-tv-tizen-anleitung",
+      "keyword": "iptv samsung smart tv tizen einrichten",
+      "gaps": "Englischsprachig, kaum Hinweise zu offiziellen Samsung-Supportwegen und Netzwerkoptimierung.",
+      "howAddressed": "Klare deutsche Tizen-Anleitung inkl. offiziellem Samsung-Verweis, Fehlerbehebung und Alternativen über externe Sticks."
+    },
+    {
+      "refTitle": "Beste IPTV Apps Deutschland 2026 12 IPTV Player für Smart TV, Fire TV, Android & Apple im Vergleich",
+      "refUrl": "https://geriptv.com/beste-iptv-apps-deutschland-2026-12-iptv-player-fur-smart-tv-fire-tv-android-apple-im-vergleich/",
+      "refLang": "DE",
+      "ourSlug": "beste-iptv-apps-deutschland-player-vergleich",
+      "keyword": "bester iptv player / beste iptv app / iptv player android",
+      "gaps": "Starkes Referenz-Ranking-Asset (Pos. 4 AI Overview für 'beste iptv app'), aber zu werblich, fehlende Vergleichstabelle und keine offiziellen Hersteller-Links.",
+      "howAddressed": "Ausführlicher 12-Player-Vergleich mit strukturierter Vergleichstabelle, Plattform-Matrix, EPG-/Codec-Fakten und offiziellen Docs (VideoLAN, Kodi, Google, Apple)."
+    },
+    {
+      "refTitle": "IPTV EPG einrichten 2026 TV Programm laden, aktualisieren und Fehler beheben",
+      "refUrl": "https://geriptv.com/iptv-epg-einrichten-2026-tv-programm-laden-aktualisieren-und-fehler-beheben/",
+      "refLang": "DE",
+      "ourSlug": "iptv-epg-einrichten-fehler-beheben",
+      "keyword": "iptv epg einrichten fehler beheben",
+      "gaps": "Keine klare Erklärung des XMLTV-Standards und fehlende Checkliste für Zeitzonen-Abweichungen.",
+      "howAddressed": "Praxisleitfaden zu XMLTV, Channel-IDs, Aktualisierungsintervallen, Sommer-/Winterzeit und Fehlerbehebung."
+    },
+    {
+      "refTitle": "IPTV auf Fire TV Stick einrichten 2026 Die komplette Anleitung für Deutschland",
+      "refUrl": "https://geriptv.com/iptv-auf-fire-tv-stick-einrichten-2026-die-komplette-anleitung-fur-deutschland/",
+      "refLang": "DE",
+      "ourSlug": "iptv-fire-tv-stick-einrichten-anleitung",
+      "keyword": "iptv fire tv stick einrichten deutschland",
+      "gaps": "Keine Hinweise auf offizielle Fire-OS-Entwickleroptionen, Speicherpflege und WLAN-5-GHz-Tipps.",
+      "howAddressed": "Vollständige Schritt-für-Schritt-Anleitung für Fire OS inkl. Entwickleroptionen, Downloader-Workflow, Sicherheitshinweisen und Router-Tipps."
+    },
+    {
+      "refTitle": "IPTV Germany 2026 Complete Guide for Smart TV Streaming",
+      "refUrl": "https://geriptv.com/iptv-germany-2026-complete-guide-for-smart-tv-streaming/",
+      "refLang": "EN",
+      "ourSlug": "smart-tv-iptv-streaming-leitfaden-deutschland",
+      "keyword": "smart tv iptv streaming leitfaden deutschland",
+      "gaps": "Nur auf Englisch; kaum Differenzierung zwischen Tizen, webOS, Google TV und älteren Geräten.",
+      "howAddressed": "Deutscher Plattform-Vergleich (Samsung Tizen, LG webOS, Android/Google TV) mit konkreter Empfehlung für LAN vs. Streaming-Stick."
+    },
+    {
+      "refTitle": "IPTV Anbieter Deutschland 2026 Worauf sollte man wirklich achten?",
+      "refUrl": "https://geriptv.com/iptv-anbieter-deutschland-2026-worauf-sollte-man-wirklich-achten/",
+      "refLang": "DE",
+      "ourSlug": "iptv-anbieter-deutschland-auswahlkriterien",
+      "keyword": "iptv anbieter deutschland auswahlkriterien",
+      "gaps": "Allgemeine Werbesätze ohne harte Prüfpunkte zu Impressum, Testzugang, Lizenzierung und Zahlungssicherheit.",
+      "howAddressed": "Objektiver Bewertungsleitfaden mit 10 konkreten Prüfkriterien, Vergleich zwischen Plattform-Typen und seriöser Risikoaufklärung."
+    },
+    {
+      "refTitle": "IPTV Deutschland 2026 Der komplette Guide für modernes Fernsehen (doppelt auf geriptv.com als .../fernsehen/ und .../fernsehen-2/)",
+      "refUrl": "https://geriptv.com/iptv-deutschland-2026-der-komplette-guide-fur-modernes-fernsehen/",
+      "refLang": "DE",
+      "ourSlug": "iptv-deutschland-komplettguide-modernes-fernsehen",
+      "keyword": "iptv deutschland modernes fernsehen guide",
+      "gaps": "Doppelte URL auf der Referenzseite (...-fernsehen/ und ...-fernsehen-2/) verursacht Kannibalisierung; fehlende Quellen und kein AI-Schema-Optimierung.",
+      "howAddressed": "Einmalig und sauber gespiegelt (kein Duplikat!), strukturiert mit Sprungmarken, Vergleichstabellen, echten Quellen und sauberem BlogPosting-Schema."
+    }
+  ],
+  "duplicateSkippedNote": "Hinweis: Auf geriptv.com existiert eine identische Zweitveröffentlichung unter https://geriptv.com/iptv-deutschland-2026-der-komplette-guide-fur-modernes-fernsehen-2/ (derselbe Titel wie .../fernsehen/). Um Duplikat-Content zu vermeiden, spiegeln wir das Thema genau einmal."
+}

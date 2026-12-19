@@ -1,0 +1,62 @@
+[
+  {
+    "slug": "grundlagen",
+    "name": "IPTV Grundlagen & Internet-TV",
+    "shortName": "Grundlagen",
+    "title": "IPTV Grundlagen & Internet-TV Ratgeber 2026 | GERIPTV",
+    "description": "Verstehe IPTV und Fernsehen über das Internet: Funktionsweise, Voraussetzungen, Unterschiede zu Kabel und Satellit sowie praktische Einstiegshilfen.",
+    "h1": "IPTV Grundlagen und Internet-TV einfach erklärt",
+    "summary": "Dieser Themenbereich bündelt leicht verständliche Grundlagenartikel zu Internet Protocol Television, Voraussetzungen und dem Umstieg vom Kabelanschluss. Er richtet sich an Haushalte in Deutschland, die Fernsehen über das Internet planen oder grundlegende Begriffe klären möchten.",
+    "color": "navy"
+  },
+  {
+    "slug": "apps-player",
+    "name": "IPTV Apps & Player",
+    "shortName": "Apps & Player",
+    "title": "IPTV Apps & Player Vergleiche 2026 | GERIPTV Ratgeber",
+    "description": "Vergleiche beliebter IPTV-Player wie IPTV Smarters, TiviMate, IBO Player, Smart IPTV und VLC für Smart TV, Android, Fire TV, Windows und Handy.",
+    "h1": "IPTV Apps und Player im Praxisvergleich",
+    "summary": "Hier findest du objektive Überblicke und Einrichtungstipps zu verbreiteten IPTV-Abspielprogrammen für Fernseher, Streaming-Sticks, PCs und Smartphones. Zielgruppe sind Nutzer in Deutschland, die eine passende Player-App für ihre vorhandenen Zugangsdaten auswählen wollen.",
+    "color": "gold"
+  },
+  {
+    "slug": "geraete-einrichtung",
+    "name": "Geräte & Einrichtung",
+    "shortName": "Geräte & Setup",
+    "title": "IPTV Geräte & Einrichtung: Anleitungen | GERIPTV Blog",
+    "description": "Schritt-für-Schritt-Guides für IPTV auf Samsung Smart TV, LG webOS, Fire TV Stick, Android TV, Apple TV, Windows, PC, Handy und MAG-Boxen in DE.",
+    "h1": "IPTV auf jedem Gerät Schritt für Schritt einrichten",
+    "summary": "Diese Artikelreihe erklärt die Einrichtung und Bedienung von IPTV auf konkreten Geräten, vom Smart TV bis zum Notebook oder Smartphone. Sie hilft Einsteigern und erfahrenen Zuschauern in Deutschland bei der zuverlässigen Konfiguration im Heimnetz.",
+    "color": "blue"
+  },
+  {
+    "slug": "recht-sicherheit",
+    "name": "Recht & Sicherheit",
+    "shortName": "Recht & Sicherheit",
+    "title": "IPTV Recht & Sicherheit in Deutschland 2026 | GERIPTV",
+    "description": "Sachliche Einordnung zur IPTV-Rechtslage in Deutschland: Urheberrecht, Risiken illegaler Listen, Seriositätsmerkmale und sicherer Umgang mit Daten.",
+    "h1": "Rechtslage und Sicherheit rund um IPTV in Deutschland",
+    "summary": "Dieser Cluster ordnet rechtliche Grundlagen, typische Warnsignale unseriöser Angebote und Datenschutzfragen sachlich auf Basis deutscher Gesetze ein. Er dient Zuschauern in Deutschland als Orientierung für informierte, rechtssichere Entscheidungen.",
+    "color": "red"
+  },
+  {
+    "slug": "tests-tarife",
+    "name": "Tests, Tarife & Vergleiche",
+    "shortName": "Tests & Tarife",
+    "title": "IPTV Tests, Tarife & Anbieter-Ratgeber | GERIPTV Blog",
+    "description": "Ratgeber zu IPTV-Testzugängen, 24h-Tests, Abo-Laufzeiten, Multiroom-Tarifen, kostenlosen Angeboten und Kriterien für den Anbieter-Vergleich.",
+    "h1": "IPTV testen, Tarife vergleichen und Kosten einordnen",
+    "summary": "Hier sammeln wir Ratgeber zu Testphasen, Laufzeitmodellen, Kostenstrukturen und Bewertungskriterien für IPTV-Dienste. Die Beiträge richten sich an Interessenten in Deutschland, die vor einem Abschluss Stabilität und Preis-Leistung realistisch prüfen möchten.",
+    "color": "green"
+  },
+  {
+    "slug": "m3u-epg-technik",
+    "name": "M3U, EPG & Technik",
+    "shortName": "M3U, EPG & Technik",
+    "title": "IPTV M3U, EPG, 4K & Technik-Ratgeber | GERIPTV Blog",
+    "description": "Technische Anleitungen zu M3U-Playlists, XMLTV-EPG, 4K-Bandbreite, WLAN-Optimierung, Xtream Codes und Multi-Device-Streaming ohne Ruckler in DE.",
+    "h1": "Technik-Ratgeber zu M3U-Listen, EPG und 4K-Streaming",
+    "summary": "Dieser Bereich erklärt die technischen Bausteine hinter IPTV: Wiedergabelisten, Programmführer, Videocodecs, Router-Einstellungen und Bandbreitenbedarf. Gedacht ist er für Anwender in Deutschland, die Aussetzer beheben oder ihre Wiedergabe sauber strukturieren wollen.",
+    "color": "purple"
+  }
+]

@@ -1,0 +1,736 @@
+[
+  {
+    "slug": "/live-tv/",
+    "title": "IPTV Live TV Deutschland: Sender, EPG & HD | GERIPTV",
+    "metaDescription": "IPTV Live TV in Deutschland über GERIPTV: +17.000 Sender im Standard-Paket, +33.000 in Premium, EPG-Programmführer, AntiFreeze und schneller WhatsApp-Start.",
+    "eyebrow": "Live TV Deutschland",
+    "h1": "Live TV per IPTV in Deutschland mit EPG und HD bis 4K",
+    "heroImage": "/assets/images/cat-live-tv.jpg",
+    "heroAlt": "Wohnzimmer mit modernem Smart TV für Live-TV-Streaming in HD und 4K",
+    "breadcrumb": [
+      { "name": "Startseite", "url": "/" },
+      { "name": "Live TV", "url": "/live-tv/" }
+    ],
+    "summary": "Auf dieser Seite erfährst du, wie Live TV mit GERIPTV in Deutschland aufgebaut ist, welche Senderumfang-Unterschiede zwischen Standard und Premium bestehen und was dein Player für den EPG braucht. Sie richtet sich an Haushalte in Deutschland, die klassisches Kabel- oder Satellitenfernsehen durch stabiles Internet-TV ergänzen oder ersetzen möchten.",
+    "ctaPrimary": "Pakete vergleichen",
+    "ctaPrimaryUrl": "/pakete/",
+    "sections": [
+      {
+        "id": "live-tv-umfang",
+        "heading": "Welche Sender bietet GERIPTV im Live-TV-Bereich?",
+        "directAnswer": "Das Standard-Paket enthält über 17.000 weltweite Sender in FHD und HD, das Premium-Paket umfasst über 33.000 weltweite Sender in 4K, FHD und HD.",
+        "bodyHtml": "<p>Beide Tarife decken deutschsprachige Programme, regionale Formate und internationale Senderfamilien ab. Alle Sender werden über gängige IPTV-Protokolle wie M3U und MAG bereitgestellt, sodass du deine gewohnten Playlists in Apps wie IPTV Smarters, TiviMate oder IBO Player organisieren kannst.</p><div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th>Merkmal</th><th>Standard</th><th>Premium</th></tr></thead><tbody><tr><td>Live-Sender</td><td>+17.000 weltweite Sender</td><td>+33.000 weltweite Sender</td></tr><tr><td>Videoqualität</td><td>FHD &amp; HD</td><td>4K, FHD &amp; HD</td></tr><tr><td>TV-Guide (EPG)</td><td>Inklusive</td><td>Inklusive</td></tr><tr><td>Formate</td><td>M3U &amp; MAG</td><td>M3U &amp; MAG</td></tr><tr><td>Stabilität</td><td>AntiFreeze &amp; 99 % Server-Uptime</td><td>AntiFreeze &amp; 99 % Server-Uptime</td></tr><tr><td>Einstiegspreis (1 Monat, 1 Gerät)</td><td>$13.99</td><td>$16.99</td></tr></tbody></table></div><p>Wenn du dich vor der Auswahl über die technischen Voraussetzungen deiner Leitung informieren möchtest, findest du konkrete Messwerte in unserem <a href=\"/internetgeschwindigkeit-fuer-iptv/\">Ratgeber zur Internetgeschwindigkeit für IPTV</a>.</p>"
+      },
+      {
+        "id": "epg-und-komfort",
+        "heading": "Wie funktioniert der elektronische Programmführer (EPG) im Alltag?",
+        "directAnswer": "Der EPG lädt Sendezeiten, Titel und Beschreibungen direkt in deine IPTV-App, damit du ähnlich wie beim Kabelreceiver durch laufende und kommende Sendungen blätterst.",
+        "bodyHtml": "<p>Ein gepflegter Programmführer spart beim Zappen Zeit. Nach dem Hinterlegen deiner Zugangsdaten aktualisiert dein Player die XMLTV-Daten automatisch im gewählten Intervall. Sollten einzelne Einträge einmal versetzt erscheinen, prüfst du zuerst die Zeitzone deiner App (für Deutschland MEZ oder MESZ).</p><p>Eine ausführliche Schritt-für-Schritt-Hilfe bietet unser Blog-Beitrag <a href=\"/blog/iptv-epg-einrichten-fehler-beheben/\">IPTV EPG einrichten und Fehler beheben</a>. Alle kompatiblen Abspielgeräte listen wir auf der <a href=\"/geraete/\">Übersicht zu Geräten und Apps</a>.</p>"
+      },
+      {
+        "id": "umschaltzeiten-und-stabilitaet",
+        "heading": "Wovon hängen Bildschärfe und stabile Umschaltzeiten ab?",
+        "directAnswer": "Entscheidend sind eine konstante Bandbreite, ein möglichst geringer WLAN-Verlust (besser LAN) und ein aktueller Hardware-Decoder auf deinem TV oder Streaming-Stick.",
+        "bodyHtml": "<p>GERIPTV setzt auf AntiFreeze-Technologie und Server mit 99 % Uptime. Auf Nutzerseite lohnt sich vor allem bei Live-Sport oder UHD-Kanälen ein direkter LAN-Anschluss. Für mehrere gleichzeitige Fernseher kannst du in den <a href=\"/pakete/\">GERIPTV Paketen</a> flexibel zwischen 1 und 5 Geräten wählen.</p><p>Für Live-Partien und Turniere findest du ergänzende Details auf unserer Seite <a href=\"/sports/\">IPTV Sport in Deutschland</a>.</p>"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Unterstützt GERIPTV Live TV auch ältere Smart-TVs?",
+        "a": "Ja, solange dein Smart TV eine gängige IPTV-App unterstützt oder über HDMI mit einem Streaming-Stick wie dem Fire TV Stick oder einer Android-TV-Box verbunden wird."
+      },
+      {
+        "q": "Kann ich Live TV auf zwei Fernsehern gleichzeitig sehen?",
+        "a": "Ja. Dafür wählst du im Standard- oder Premium-Tarif die passende Verbindungsklasse für 2 bis 5 gleichzeitige Geräte. Alle Preise stehen auf der Paketseite."
+      },
+      {
+        "q": "Wie fordere ich einen Testzugang für Live TV an?",
+        "a": "Du erreichst GERIPTV direkt über WhatsApp. Mit einem Klick auf den Test-Button öffnet sich die vorformulierte Nachricht für einen kostenlosen Testzugang."
+      }
+    ]
+  },
+  {
+    "slug": "/movies/",
+    "title": "IPTV Filme Deutschland: VOD-Katalog in HD & 4K | GERIPTV",
+    "metaDescription": "Filme auf Abruf mit GERIPTV in Deutschland: +100.000 Filme und Serien im Standard-Plan, +120.000 im Premium-Plan, kostenlose Updates und 4K-Option.",
+    "eyebrow": "Filme auf Abruf",
+    "h1": "IPTV Filme auf Abruf für das Heimkino in Deutschland",
+    "heroImage": "/assets/images/cat-movies.jpg",
+    "heroAlt": "Abgedunkeltes Heimkino mit großem 4K-Bildschirm für Filme auf Abruf",
+    "breadcrumb": [
+      { "name": "Startseite", "url": "/" },
+      { "name": "Movies", "url": "/movies/" }
+    ],
+    "summary": "Diese Seite gibt dir einen kompakten Überblick über den On-Demand-Filmkatalog von GERIPTV, verfügbare Bildqualitäten und sinnvolle Player-Einstellungen für ruhige Filmabende. Sie richtet sich an Filmfans in Deutschland, die Live-TV und eine große VOD-Bibliothek in einer einzigen App bündeln möchten.",
+    "ctaPrimary": "Tarife ansehen",
+    "ctaPrimaryUrl": "/pakete/",
+    "sections": [
+      {
+        "id": "vod-katalog",
+        "heading": "Wie groß ist die VOD-Auswahl in Standard und Premium?",
+        "directAnswer": "Das Standard-Paket umfasst über 100.000 Filme und Serien in FHD und HD, während Premium über 120.000 Titel inklusive 4K-Auflösung bereitstellt.",
+        "bodyHtml": "<p>Kostenlose Updates für TV-Sender und VOD-Inhalte gehören bei beiden Tarifen fest dazu. In modernen Playern sind Live-TV, Filme und Serien sauber voneinander getrennt, damit du über Suche, Genre-Filter und Favoriten schnell den passenden Filmabend findest.</p><p>Du schaust gerne ganze Staffeln am Stück? Unsere separate Übersicht <a href=\"/series/\">IPTV Serien in Deutschland</a> zeigt dir, wie Episodenlisten und Multi-Device-Zugänge im Haushalt zusammenspielen.</p>"
+      },
+      {
+        "id": "bildqualitaet-4k",
+        "heading": "Was brauchst du für flüssige 4K-Filmwiedergabe?",
+        "directAnswer": "Für stabile 4K-Streams solltest du eine dauerhafte Bandbreite von mindestens 20 bis 25 Mbit/s pro aktivem Gerät einplanen und möglichst ein 5-GHz-WLAN oder LAN-Kabel nutzen.",
+        "bodyHtml": "<p>Gerade bei langen Filmen mit hoher Bitrate entscheidet dein Heimnetz über den Komfort. Ältere Fernseher profitieren oft von einem externen Streaming-Stick, der moderne Codecs wie H.265 (HEVC) flüssig dekodiert. Mehr dazu liest du in unserem <a href=\"/internetgeschwindigkeit-fuer-iptv/\">Bandbreiten-Leitfaden</a> und im Setup-Guide für den <a href=\"/geraete/fire-tv-stick/\">Amazon Fire TV Stick</a>.</p>"
+      },
+      {
+        "id": "tonspuren-untertitel",
+        "heading": "Lassen sich Tonspuren und Untertitel im Player umschalten?",
+        "directAnswer": "Ja, sofern ein Titel mehrere Audio- oder Untertitelspuren mitbringt, kannst du diese direkt im Wiedergabemenü deines IPTV-Players wechseln.",
+        "bodyHtml": "<p>Apps wie IPTV Smarters, TiviMate oder VLC erlauben den Wechsel zwischen verfügbaren Audiospuren und optionalen Untertiteln während der Wiedergabe. Für Familien mit unterschiedlichen Sprachwünschen lohnt sich auch unser Ratgeber <a href=\"/blog/iptv-europa-mehrsprachige-haushalte-guide/\">IPTV für mehrsprachige Haushalte</a>.</p>"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Sind die VOD-Updates in beiden Paketen enthalten?",
+        "a": "Ja. Sowohl Standard als auch Premium beinhalten kostenlose Updates für TV-Kanäle und den gesamten VOD-Bereich."
+      },
+      {
+        "q": "Welcher Tarif lohnt sich für 4K-Filme?",
+        "a": "Für 4K-Unterstützung wählst du das Premium-Paket. Standard konzentriert sich auf zuverlässige FHD- und HD-Wiedergabe."
+      }
+    ]
+  },
+  {
+    "slug": "/series/",
+    "title": "IPTV Serien Deutschland: Staffeln auf Abruf | GERIPTV",
+    "metaDescription": "Serien per IPTV in Deutschland mit GERIPTV: +100.000 Filme und Serien in Standard, +120.000 in Premium, strukturiert nach Staffeln für bis zu 5 Geräte.",
+    "eyebrow": "Serien & Staffeln",
+    "h1": "IPTV Serien in Deutschland strukturiert nach Staffeln streamen",
+    "heroImage": "/assets/images/cat-series.jpg",
+    "heroAlt": "Modernes Wohnzimmer mit Wandfernseher und Tablet für Serien-Streaming",
+    "breadcrumb": [
+      { "name": "Startseite", "url": "/" },
+      { "name": "Series", "url": "/series/" }
+    ],
+    "summary": "Hier erfährst du, wie der Serienbereich bei GERIPTV organisiert ist, wie Haushalte mit mehreren Bildschirmen parallel schauen und welche Player die bequemste Episodenführung bieten. Die Seite richtet sich an Serienfans und Familien in Deutschland, die abends im Wohnzimmer und unterwegs auf Tablet oder Smartphone weiterschauen wollen.",
+    "ctaPrimary": "Standard & Premium prüfen",
+    "ctaPrimaryUrl": "/pakete/",
+    "sections": [
+      {
+        "id": "serien-organisation",
+        "heading": "Wie sind Serien und Episoden in IPTV-Apps aufgebaut?",
+        "directAnswer": "Über Xtream-Codes- oder M3U-Einbindung sortieren moderne IPTV-Player Serien automatisch nach Titel, Staffel und Einzelfolge.",
+        "bodyHtml": "<p>Dadurch behältst du selbst bei langen Serien mit vielen Staffeln den Überblick. Favoritenlisten und Suchfunktionen reduzieren das Scrollen. Im Standard-Tarif greifst du auf über 100.000 Filme und Serien zu, im Premium-Tarif auf über 120.000 Titel.</p><p>Wenn du wissen möchtest, welche Apps die beste Serien-Oberfläche mitbringen, hilft dir unser <a href=\"/blog/beste-iptv-apps-deutschland-player-vergleich/\">Vergleich von 12 IPTV-Playern für Deutschland</a>.</p>"
+      },
+      {
+        "id": "multiroom-serien",
+        "heading": "Können mehrere Personen gleichzeitig verschiedene Serien starten?",
+        "directAnswer": "Ja, wenn du einen Tarif mit 2 bis 5 Geräten buchst, läuft jede Verbindung unabhängig im Wohnzimmer, Schlafzimmer oder auf dem Mobilgerät.",
+        "bodyHtml": "<p>Ein Einzelzugang eignet sich für eine Person. Sobald zwei Fernseher oder ein Fernseher plus Tablet parallel aktiv sind, empfiehlt sich eine Multi-Device-Option. Alle Staffelpreise für 1 bis 5 Geräte findest du transparent auf der Seite <a href=\"/pakete/\">IPTV Pakete</a>.</p><p>Praktische Tipps zur Planung von zwei Fernsehern und dem zugehörigen Bandbreitenbedarf stehen im Beitrag <a href=\"/blog/iptv-mehrere-geraete-multiroom-planen/\">IPTV auf mehreren Geräten planen</a>.</p>"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Funktioniert Serien-Streaming auch auf dem iPhone oder Android-Handy?",
+        "a": "Ja. Mit geeigneten Playern wie IPTV Smarters oder VLC kannst du Serien unterwegs im WLAN oder über Mobilfunk abrufen."
+      },
+      {
+        "q": "Wie oft wird der Katalog aktualisiert?",
+        "a": "Beide Tarife beinhalten laufende kostenlose Updates für Live-Sender und den Film- und Serienkatalog."
+      }
+    ]
+  },
+  {
+    "slug": "/sports/",
+    "title": "IPTV Sport Deutschland: Live-Events & Tipps | GERIPTV",
+    "metaDescription": "IPTV Sport in Deutschland mit GERIPTV: Hinweise zu Bildrate, Bandbreite, AntiFreeze-Technologie und stabiler Einrichtung für Fußball- und Sportabende.",
+    "eyebrow": "IPTV Sport",
+    "h1": "IPTV Sport in Deutschland stabil und ohne Aussetzer erleben",
+    "heroImage": "/assets/images/cat-sports.jpg",
+    "heroAlt": "Beleuchtetes europäisches Fußballstadion am Abend unter Flutlicht",
+    "breadcrumb": [
+      { "name": "Startseite", "url": "/" },
+      { "name": "Sports", "url": "/sports/" }
+    ],
+    "summary": "Dieser Leitfaden zeigt dir, worauf es bei Live-Sport über IPTV in Deutschland wirklich ankommt: konstante Bandbreite, saubere Bildwiederholung, geringe WLAN-Störungen und ein klarer Überblick über unsere Pakete. Er ist für Sportinteressierte gedacht, die schnelle Bewegungen ohne lästiges Nachladen verfolgen möchten.",
+    "ctaPrimary": "Pakete für Live-Sport ansehen",
+    "ctaPrimaryUrl": "/pakete/",
+    "sections": [
+      {
+        "id": "sport-technik",
+        "heading": "Warum ist Live-Sport technisch anspruchsvoller als Filme?",
+        "directAnswer": "Bei Live-Übertragungen kann der Player kaum vorausschauend puffern, und schnelle Kameraschwenks verlangen hohe, gleichmäßige Bitraten und flüssige Bildraten.",
+        "bodyHtml": "<p>Während ein Film auf Abruf mehrere Sekunden vorauslädt, zählt beim Live-Spiel die laufende Stabilität jeder einzelnen Sekunde. Deshalb kombiniert GERIPTV AntiFreeze-Technologie mit Servern auf 99 % Uptime-Niveau. Auf deiner Seite lohnt sich für das Hauptgerät fast immer ein Netzwerkkabel statt schwankendem WLAN.</p><div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th>Auflösung</th><th>Empfohlene Mindestleitung pro Stream</th><th>Praxis-Empfehlung für Haushalte</th></tr></thead><tbody><tr><td>HD (720p)</td><td>ca. 10 Mbit/s</td><td>25 Mbit/s</td></tr><tr><td>Full HD (1080p, 50/60 FPS)</td><td>ca. 20 Mbit/s</td><td>50 Mbit/s</td></tr><tr><td>4K UHD</td><td>ca. 35–50 Mbit/s</td><td>100 Mbit/s+</td></tr></tbody></table></div><p>Details zu Messwerkzeugen wie der offiziellen Breitbandmessung der Bundesnetzagentur findest du im <a href=\"/internetgeschwindigkeit-fuer-iptv/\">Ratgeber zur Internetgeschwindigkeit</a>.</p>"
+      },
+      {
+        "id": "sport-player-tipps",
+        "heading": "Welche Einstellungen helfen gegen Ruckler bei großen Spielen?",
+        "directAnswer": "Schließe unnötige Downloads im Heimnetz, verbinde den Fernseher oder Stick per LAN und teste deinen Zugang vorab während der Abendzeit.",
+        "bodyHtml": "<p>Zusätzlich empfiehlt sich in Playern wie TiviMate oder IPTV Smarters der Wechsel auf Hardware-Dekodierung sowie ein maßvoller Puffer. Ein kurzer Funktionstest vor dem Wochenende zeigt dir sofort, ob Router, Kabel und Gerät sauber harmonieren. Wie du systematisch vorgehst, erklärt unser Beitrag <a href=\"/blog/iptv-test-24-stunden-checkliste/\">IPTV Test richtig durchführen</a>.</p>"
+      },
+      {
+        "id": "sport-rechtlicher-hinweis",
+        "heading": "Worauf sollten Nutzer in Deutschland rechtlich achten?",
+        "directAnswer": "IPTV als Übertragungstechnik ist legal; entscheidend ist immer, ob die abgerufenen Sport- und Pay-TV-Inhalte über entsprechende Lizenzen verfügen.",
+        "bodyHtml": "<p>Informiere dich vor Vertragsabschlüssen bei Anbietern generell über Impressum, klare Konditionen und Lizenzfragen. Eine sachliche Übersicht zur Gesetzeslage in Deutschland nach dem Urheberrechtsgesetz liest du in unserem Artikel <a href=\"/blog/iptv-legal-rechtslage-deutschland/\">Ist IPTV legal in Deutschland?</a>.</p>"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Ist WLAN für Live-Sport per IPTV ausreichend?",
+        "a": "In der Nähe des Routers im 5-GHz-Band oft ja. Für absolute Ausfallsicherheit bei langen Übertragungen bleibt eine direkte LAN-Verbindung die bessere Wahl."
+      },
+      {
+        "q": "Reicht das Standard-Paket für Full-HD-Sportübertragungen?",
+        "a": "Ja, das Standard-Paket liefert FHD- und HD-Sender. Wenn du zusätzlich 4K-Inhalte und über 33.000 Sender wünschst, passt das Premium-Paket besser."
+      }
+    ]
+  },
+  {
+    "slug": "/pakete/",
+    "title": "IPTV Pakete Deutschland: Standard & Premium | GERIPTV",
+    "metaDescription": "GERIPTV Pakete im Vergleich: Standard ab $13.99 und Premium ab $16.99 für 1, 3, 6 oder 12 Monate sowie 1 bis 5 Geräte. Direkt per WhatsApp bestellen.",
+    "eyebrow": "Tarife & Preise",
+    "h1": "IPTV Pakete für Deutschland: Standard und Premium im Vergleich",
+    "heroImage": "/assets/images/devices-showcase.jpg",
+    "heroAlt": "Übersicht kompatibler Streaming-Geräte für GERIPTV Standard- und Premium-Pakete",
+    "breadcrumb": [
+      { "name": "Startseite", "url": "/" },
+      { "name": "Pakete", "url": "/pakete/" }
+    ],
+    "summary": "Auf dieser Tarifseite vergleichst du die beiden festen GERIPTV Pakete Standard und Premium für 1, 3, 6 oder 12 Monate sowie für 1 bis 5 gleichzeitige Geräte. Sie ist für Interessenten in Deutschland gedacht, die sofort den exakten Preis pro Laufzeit sehen und ihren Zugang oder einen kostenlosen Test direkt per WhatsApp anfragen wollen.",
+    "ctaPrimary": "Kostenlosen Test per WhatsApp",
+    "ctaPrimaryWa": "trial",
+    "includePricing": true,
+    "sections": [
+      {
+        "id": "tarif-vergleich",
+        "heading": "Worin unterscheiden sich Standard und Premium?",
+        "directAnswer": "Standard bietet +17.000 Sender und +100.000 Filme/Serien in FHD & HD; Premium erweitert das Angebot auf +33.000 Sender, +120.000 Filme/Serien und 4K-Qualität.",
+        "bodyHtml": "<p>Alle Komfortfunktionen wie sofortige Aktivierung, kostenlose Updates für TV und VOD, AntiFreeze-Technologie, TV-Guide (EPG), M3U- und MAG-Format, 99 % Server-Uptime sowie weltweiter Zugriff sind in beiden Plänen identisch enthalten. Wähle oben einfach Paket und Geräteanzahl (1 bis 5 Geräte), und alle vier Laufzeit-Karten samt WhatsApp-Link aktualisieren sich sofort.</p><p>Wenn du unsicher bist, ob 1 oder mehrere Verbindungen für deinen Haushalt sinnvoll sind, hilft dir unser Ratgeber <a href=\"/blog/iptv-abo-laufzeit-kosten-verbindungen-ratgeber/\">IPTV Abo: Laufzeit, Kosten und Verbindungen richtig wählen</a>. Informationen zur passenden Leitung gibt es im <a href=\"/internetgeschwindigkeit-fuer-iptv/\">Geschwindigkeits-Guide</a>.</p>"
+      },
+      {
+        "id": "whatsapp-bestellablauf",
+        "heading": "Wie läuft die Bestellung über WhatsApp ab?",
+        "directAnswer": "Ein Klick auf den Button bei deinem Wunschpaket öffnet WhatsApp mit einer fertig ausgefüllten Nachricht, die Plan, Laufzeit und Gerätezahl enthält.",
+        "bodyHtml": "<p>Wir setzen bewusst auf WhatsApp als einzigen Kontakt- und Bestellkanal, ohne unübersichtliche Formulare oder versteckte E-Mail-Ketten. So klären wir Gerätekompatibilität, deinen kostenlosen Testzugang und die Aktivierung direkt im Chat.</p>"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Wie viele Geräte kann ich maximal in einem Paket kombinieren?",
+        "a": "Die festen Tariftabellen gelten für 1 bis maximal 5 gleichzeitige Geräte. Sowohl Standard als auch Premium stehen für 1, 3, 6 und 12 Monate bereit."
+      },
+      {
+        "q": "Gibt es eine automatische Verlängerung oder versteckte Kosten?",
+        "a": "Du buchst genau die ausgewählte Laufzeit (1, 3, 6 oder 12 Monate) über WhatsApp. Alle genannten Preise in der Tabelle gelten eindeutig für den jeweiligen Zeitraum."
+      },
+      {
+        "q": "Kann ich vor der Entscheidung einen kostenlosen Test anfordern?",
+        "a": "Ja. Klicke einfach auf einen der Test-Buttons, um GERIPTV direkt über WhatsApp nach einem kostenlosen Testzugang zu fragen."
+      },
+      {
+        "q": "Welche Formate werden nach der Aktivierung unterstützt?",
+        "a": "Beide Tarife unterstützen M3U-Playlists und das MAG-Format, kompatibel mit gängigen IPTV-Apps auf Smart TV, Fire TV Stick, Android, Apple TV, Windows, Mac und Receivern."
+      }
+    ]
+  },
+  {
+    "slug": "/geraete/",
+    "title": "IPTV Geräte & Apps Deutschland: Übersicht | GERIPTV",
+    "metaDescription": "Alle kompatiblen IPTV Geräte und Apps für GERIPTV in Deutschland: Smart TV, Fire TV Stick, Android TV, Apple TV, Windows, Mac, MAG und Enigma2.",
+    "eyebrow": "Geräte & Apps",
+    "h1": "IPTV Geräte und Apps für jeden Bildschirm in Deutschland",
+    "heroImage": "/assets/images/devices-showcase.jpg",
+    "heroAlt": "Fernseher, Streaming-Stick, Tablet und Smartphone als kompatible IPTV-Geräte",
+    "breadcrumb": [
+      { "name": "Startseite", "url": "/" },
+      { "name": "Geräte", "url": "/geraete/" }
+    ],
+    "summary": "Diese zentrale Geräte-Übersicht führt dich direkt zu den einzelnen Einrichtungsanleitungen für Samsung & LG Smart TVs, Amazon Fire TV Stick, Android TV, Apple TV, Windows/Mac sowie MAG- und Enigma2-Boxen. Sie richtet sich an Nutzer in Deutschland, die vor oder nach der Bestellung wissen wollen, wie ihr vorhandenes Gerät optimal eingerichtet wird.",
+    "ctaPrimary": "Zu den Paketen",
+    "ctaPrimaryUrl": "/pakete/",
+    "deviceHubCards": true,
+    "sections": [
+      {
+        "id": "geraete-auswahl",
+        "heading": "Welches Gerät eignet sich am besten für IPTV im Wohnzimmer?",
+        "directAnswer": "Für die meisten Haushalte in Deutschland liefern Android-/Google-TV-Geräte oder ein aktueller Fire TV Stick 4K die größte App-Auswahl und die flüssigste Bedienung.",
+        "bodyHtml": "<p>Direkte Smart-TV-Apps auf Samsung (Tizen) und LG (webOS) sind praktisch, weil keine zweite Fernbedienung nötig ist. Wer jedoch maximale Flexibilität bei Playern wie TiviMate oder schnelle Hardware-Updates wünscht, greift oft zu einem kompakten Streaming-Stick per HDMI. Für den Abgleich deiner Leitung wirf außerdem einen Blick auf den <a href=\"/internetgeschwindigkeit-fuer-iptv/\">Ratgeber zur Internetgeschwindigkeit</a>.</p>"
+      },
+      {
+        "id": "verbreitete-apps",
+        "heading": "Welche IPTV-Player sind mit GERIPTV kompatibel?",
+        "directAnswer": "Über M3U-Playlists und MAG-Unterstützung laufen deine Zugangsdaten unter anderem in IPTV Smarters Pro, TiviMate, IBO Player, XCIPTV, Smart IPTV, VLC und Kodi.",
+        "bodyHtml": "<p>Beachte dabei stets: Reine Player-Apps liefern selbst keine Sender, sondern stellen lediglich die Oberfläche für deine Zugangsdaten bereit. Den großen Plattform-Check mit Vor- und Nachteilen findest du im Artikel <a href=\"/blog/beste-iptv-apps-deutschland-player-vergleich/\">12 IPTV-Player für Deutschland im Vergleich</a>.</p>"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Muss ich zusätzliche Hardware kaufen, wenn ich einen Smart TV besitze?",
+        "a": "Meist nicht. Viele Samsung- und LG-Fernseher sowie Android-TVs erlauben die direkte Installation kompatibler Player. Nur bei sehr alten Modellen lohnt sich ein Fire TV Stick."
+      },
+      {
+        "q": "Hilft GERIPTV bei Fragen zur Einrichtung?",
+        "a": "Ja. Über unseren WhatsApp-Support unterstützen wir dich bei allgemeinen Fragen zu Formaten, App-Auswahl und dem Start."
+      }
+    ]
+  },
+  {
+    "slug": "/geraete/smart-tv/",
+    "title": "IPTV auf Smart TV einrichten: Samsung & LG | GERIPTV",
+    "metaDescription": "Schritt-für-Schritt-Anleitung für IPTV auf Samsung Tizen und LG webOS Smart TVs in Deutschland: App-Auswahl, Playlist-Upload, LAN-Tipps und FAQ.",
+    "eyebrow": "Geräte-Anleitung · Smart TV",
+    "h1": "IPTV auf Samsung und LG Smart TVs in Deutschland einrichten",
+    "heroImage": "/assets/images/cat-live-tv.jpg",
+    "heroAlt": "Wall-mounted Smart TV eingerichtet für IPTV-Streaming in Deutschland",
+    "breadcrumb": [
+      { "name": "Startseite", "url": "/" },
+      { "name": "Geräte", "url": "/geraete/" },
+      { "name": "Smart TV", "url": "/geraete/smart-tv/" }
+    ],
+    "summary": "Dieser Guide erklärt die Einrichtung von IPTV auf Samsung Smart TVs (Tizen) und LG Fernsehern (webOS) ohne zusätzliche Set-Top-Box. Er ist für Haushalte in Deutschland geschrieben, die Live-TV und VOD direkt über ihre TV-Fernbedienung steuern möchten.",
+    "ctaPrimary": "Tarife ansehen",
+    "ctaPrimaryUrl": "/pakete/",
+    "sections": [
+      {
+        "id": "smart-tv-schritte",
+        "heading": "Wie installierst du eine IPTV-App auf Samsung oder LG?",
+        "directAnswer": "Öffne den offiziellen App-Store deines Fernsehers (Samsung Apps oder LG Content Store), installiere einen kompatiblen Player und hinterlege deine M3U- oder Xtream-Daten.",
+        "bodyHtml": "<ol><li>Verbinde deinen Smart TV möglichst per LAN-Kabel oder stabilem 5-GHz-WLAN mit deinem Router.</li><li>Suche im Samsung Smart Hub bzw. LG Content Store nach einer verfügbaren Player-App wie IBO Player, Smart IPTV, SS IPTV oder IPTV Smarters (Verfügbarkeit variiert je nach Baujahr).</li><li>Starte die App, notiere gegebenenfalls MAC-Adresse und Geräteschlüssel oder wähle das Login über Zugangsdaten.</li><li>Lade deine M3U-Playlist oder API-Daten und starte den Fernseher nach dem ersten Abruf einmal neu, damit Senderlisten und EPG sauber im Speicher liegen.</li></ol><p>Ausführliche Tipps speziell für Tizen-Modelle liest du in unserem Blog-Beitrag <a href=\"/blog/iptv-samsung-smart-tv-tizen-anleitung/\">IPTV auf Samsung Smart TV einrichten</a>. Prüfe bei Rucklern zuerst unsere Werte im <a href=\"/internetgeschwindigkeit-fuer-iptv/\">Bandbreiten-Guide</a>.</p>"
+      },
+      {
+        "id": "smart-tv-tipp-alt",
+        "heading": "Was tun, wenn dein Smart TV die Wunsch-App nicht anbietet?",
+        "directAnswer": "Bei älteren Modellen oder fehlenden Store-Apps löst ein günstiger externer Streaming-Stick per HDMI das Problem dauerhaft.",
+        "bodyHtml": "<p>Schließe dazu einen Stick wie den <a href=\"/geraete/fire-tv-stick/\">Amazon Fire TV Stick</a> oder eine <a href=\"/geraete/android-tv/\">Android TV Box</a> an. So erhältst du schnellere Prozessoren, regelmäßigere App-Updates und Zugriff auf Player wie TiviMate.</p>"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Funktioniert GERIPTV auf Samsung und LG Geräten?",
+        "a": "Ja. Über M3U-Unterstützung lassen sich GERIPTV-Zugänge in allen kompatiblen Player-Apps auf Tizen und webOS nutzen."
+      },
+      {
+        "q": "Warum startet ein 4K-Stream auf dem Smart TV manchmal verzögert?",
+        "a": "Häufig drosselt eine schwache WLAN-Verbindung oder ein voller App-Cache. Teste ein Netzwerkkabel und prüfe deine Leitung."
+      }
+    ]
+  },
+  {
+    "slug": "/geraete/fire-tv-stick/",
+    "title": "IPTV auf Fire TV Stick einrichten: Guide | GERIPTV",
+    "metaDescription": "IPTV auf dem Amazon Fire TV Stick in Deutschland einrichten: Entwickleroptionen, Downloader-App, Player-Empfehlungen und WLAN-Tipps von GERIPTV.",
+    "eyebrow": "Geräte-Anleitung · Fire TV",
+    "h1": "IPTV auf dem Amazon Fire TV Stick sauber einrichten",
+    "heroImage": "/assets/images/devices-showcase.jpg",
+    "heroAlt": "Streaming-Stick und kompakte Fernbedienung für IPTV auf dem Fernseher",
+    "breadcrumb": [
+      { "name": "Startseite", "url": "/" },
+      { "name": "Geräte", "url": "/geraete/" },
+      { "name": "Fire TV Stick", "url": "/geraete/fire-tv-stick/" }
+    ],
+    "summary": "Auf dieser Seite bekommst du eine strukturierte Schritt-für-Schritt-Anleitung für die IPTV-Nutzung auf allen aktuellen Amazon Fire TV Sticks in Deutschland. Sie richtet sich an Einsteiger und erfahrene Nutzer, die Fire OS sicher einrichten und typische Stolperfallen beim App-Download vermeiden möchten.",
+    "ctaPrimary": "Pakete vergleichen",
+    "ctaPrimaryUrl": "/pakete/",
+    "sections": [
+      {
+        "id": "fire-tv-vorbereitung",
+        "heading": "Wie aktivierst du die Entwickleroptionen auf dem Fire TV Stick?",
+        "directAnswer": "Gehe zu Einstellungen > Mein Fire TV > Info und drücke siebenmal auf den Namen deines Sticks, um die Entwickleroptionen sichtbar zu machen.",
+        "bodyHtml": "<ol><li>Öffne auf dem Startbildschirm das Zahnrad-Symbol und navigiere zu <em>Mein Fire TV</em> und <em>Info</em>.</li><li>Drücke siebenmal zügig die mittlere OK-Taste auf dem Gerätenamen, bis die Meldung für den Entwicklermodus erscheint.</li><li>Installiere die kostenlose App <em>Downloader</em> direkt aus dem offiziellen Amazon Appstore.</li><li>Erlaube dem Downloader unter <em>Entwickleroptionen > Unbekannte Apps installieren</em> die Installation von APK-Dateien nur aus vertrauenswürdigen Herstellerquellen.</li><li>Lösche heruntergeladene APK-Dateien nach der Installation, um den begrenzten Speicher des Sticks freizuhalten.</li></ol><p>Welche kostenlosen Player besonders gut auf Fire OS laufen, zeigt unser Ratgeber <a href=\"/blog/fire-tv-stick-kostenloser-iptv-player/\">Bester kostenloser IPTV-Player für Fire TV Stick</a>. Weitere Details zu M3U und EPG findest du in der <a href=\"/blog/iptv-fire-tv-stick-einrichten-anleitung/\">ausführlichen Fire-TV-Anleitung im Blog</a>.</p>"
+      },
+      {
+        "id": "fire-tv-netzwerk",
+        "heading": "Wie vermeidest du Aussetzer auf dem Fire TV Stick?",
+        "directAnswer": "Nutze das 5-GHz-WLAN oder den optionalen Ethernet-Adapter, schließe Hintergrund-Apps und verwende den HDMI-Extender für besseren Funkempfang.",
+        "bodyHtml": "<p>Direkt hinter einem großen Metall-Chassis des Fernsehers fällt das WLAN-Signal oft spürbar ab. Die beigelegte kurze HDMI-Verlängerung verbessert den Empfang deutlich. Prüfe bei Bedarf auch die anderen Gerätetipps in der <a href=\"/geraete/\">Geräte-Übersicht</a> oder die Bandbreitenwerte unter <a href=\"/internetgeschwindigkeit-fuer-iptv/\">Internetgeschwindigkeit für IPTV</a>.</p>"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Brauche ich für IPTV unbedingt einen Fire TV Stick 4K?",
+        "a": "Für HD- und FHD-Streams genügen ältere Sticks. Für flüssiges 4K und schnellere Menüführung empfehlen sich die 4K- oder 4K-Max-Modelle."
+      },
+      {
+        "q": "Welche Apps sind auf dem Fire TV Stick am beliebtesten?",
+        "a": "Vor allem TiviMate, IPTV Smarters Pro, XCIPTV und IBO Player sind wegen EPG-Darstellung und Fernbedienungssteuerung verbreitet."
+      }
+    ]
+  },
+  {
+    "slug": "/geraete/android-tv/",
+    "title": "IPTV auf Android TV & Google TV nutzen (2026) | GERIPTV",
+    "metaDescription": "IPTV auf Android TV, Google TV und Android-Smartphones einrichten: Play-Store-Player, TiviMate-Tipps, Puffer-Einstellungen und FAQ von GERIPTV.",
+    "eyebrow": "Geräte-Anleitung · Android",
+    "h1": "IPTV auf Android TV und Google TV optimal einrichten",
+    "heroImage": "/assets/images/cat-series.jpg",
+    "heroAlt": "Fernseher und Android-Tablet eingerichtet für IPTV-Streaming",
+    "breadcrumb": [
+      { "name": "Startseite", "url": "/" },
+      { "name": "Geräte", "url": "/geraete/" },
+      { "name": "Android TV", "url": "/geraete/android-tv/" }
+    ],
+    "summary": "Diese Anleitung erklärt die Einrichtung von IPTV auf Fernsehern und Streaming-Boxen mit Android TV oder Google TV sowie auf Android-Smartphones. Zielgruppe sind Anwender in Deutschland, die Play-Store-Apps wie TiviMate oder IPTV Smarters ohne Umwege konfigurieren möchten.",
+    "ctaPrimary": "Tarif wählen",
+    "ctaPrimaryUrl": "/pakete/",
+    "sections": [
+      {
+        "id": "android-tv-setup",
+        "heading": "Warum gilt Android TV als besonders stark für IPTV?",
+        "directAnswer": "Android TV und Google TV bieten direkten Zugriff auf den Google Play Store, breite Codec-Unterstützung und erstklassige Player mit TV-optimierter Fernbedienungsführung.",
+        "bodyHtml": "<ol><li>Öffne den Google Play Store auf deinem Fernseher oder deiner Android-Box (z. B. Sony, Philips, Nvidia Shield, Chromecast mit Google TV).</li><li>Installiere einen bewährten Player wie TiviMate, IPTV Smarters Pro, XCIPTV oder VLC.</li><li>Gib deine Zugangsdaten (M3U-URL oder Xtream-Codes) ein und prüfe nach dem Laden den EPG-Abgleich.</li><li>Stelle in den Player-Optionen den Video-Decoder auf <em>Hardware</em>, um Ruckler zu minimieren.</li></ol><p>Tipps für unterwegs liest du in unserem Blog-Ratgeber <a href=\"/blog/fernsehen-auf-dem-handy-iptv/\">Fernsehen auf dem Handy</a>. Vergleiche außerdem alle Plattformen auf der <a href=\"/geraete/\">Geräte-Übersichtsseite</a>.</p>"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Funktioniert dieselbe Playlist auf Android TV und Android-Smartphone?",
+        "a": "Ja, du kannst dieselben Zugangsdaten einrichten. Für gleichzeitiges Schauen auf beiden Geräten benötigst du einen Tarif für 2 oder mehr Geräte."
+      }
+    ]
+  },
+  {
+    "slug": "/geraete/apple-tv/",
+    "title": "IPTV auf Apple TV, iPhone & iPad nutzen (2026) | GERIPTV",
+    "metaDescription": "IPTV auf Apple TV 4K (tvOS), iPhone und iPad (iOS/iPadOS) einrichten: App-Store-Empfehlungen, AirPlay-Hinweise, LAN- und WLAN-Tipps von GERIPTV.",
+    "eyebrow": "Geräte-Anleitung · Apple",
+    "h1": "IPTV auf Apple TV, iPhone und iPad zuverlässig einrichten",
+    "heroImage": "/assets/images/devices-showcase.jpg",
+    "heroAlt": "Moderne Streaming-Geräte inklusive Smartphone und Tablet im Studio-Setup",
+    "breadcrumb": [
+      { "name": "Startseite", "url": "/" },
+      { "name": "Geräte", "url": "/geraete/" },
+      { "name": "Apple TV", "url": "/geraete/apple-tv/" }
+    ],
+    "summary": "Dieser Leitfaden fasst zusammen, wie du IPTV über offizielle App-Store-Player auf Apple TV (tvOS), iPhone und iPad einrichtest. Er ist für Apple-Haushalte in Deutschland gedacht, die ein aufgeräumtes Design und flüssige 4K-Wiedergabe schätzen.",
+    "ctaPrimary": "Pakete ansehen",
+    "ctaPrimaryUrl": "/pakete/",
+    "sections": [
+      {
+        "id": "apple-tv-setup",
+        "heading": "Welche Schritte sind für Apple TV und iOS nötig?",
+        "directAnswer": "Lade einen kompatiblen tvOS- oder iOS-Player aus dem offiziellen Apple App Store herunter und importiere deine M3U-Playlist oder Xtream-Codes.",
+        "bodyHtml": "<ol><li>Starte den App Store auf Apple TV, iPhone oder iPad und suche nach einem aktuellen IPTV-Player (zum Beispiel GSE Smart IPTV, IPTV Smarters oder VLC für einfache M3U-Listen).</li><li>Wähle in der App das passende Anmeldeformat und übertrage Server-Adresse oder Playlist-URL sorgfältig ohne Leerzeichen.</li><li>Auf Apple TV 4K lohnt sich für UHD-Streams ein Ethernet-Kabel direkt an der Box.</li><li>Prüfe regelmäßig den Speicherplatz und aktualisiere den Player über den App Store.</li></ol><p>Zur Prüfung deiner Netzwerkgeschwindigkeit besuche unseren <a href=\"/internetgeschwindigkeit-fuer-iptv/\">Bandbreiten-Ratgeber</a>. Eine allgemeine Einordnung der Player findest du in unserem <a href=\"/blog/beste-iptv-apps-deutschland-player-vergleich/\">IPTV-Apps-Vergleich</a>.</p>"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Kann ich Streams vom iPhone per AirPlay auf den Fernseher übertragen?",
+        "a": "Ja, sofern App und Zielgerät AirPlay unterstützen. Für längere 4K-Sitzungen läuft eine native App auf dem Apple TV jedoch stabiler."
+      }
+    ]
+  },
+  {
+    "slug": "/geraete/windows-mac/",
+    "title": "IPTV auf Windows PC & Mac einrichten | GERIPTV Guide",
+    "metaDescription": "IPTV auf Windows 11, Windows 10 und macOS einrichten: VLC Media Player, Kodi und Desktop-Apps im Vergleich mit Tipps für flüssiges Streaming.",
+    "eyebrow": "Geräte-Anleitung · Desktop",
+    "h1": "IPTV auf Windows PC und Mac bequem abspielen",
+    "heroImage": "/assets/images/cat-movies.jpg",
+    "heroAlt": "Hochauflösender Bildschirm zur Wiedergabe von Filmen und Live-TV am Computer",
+    "breadcrumb": [
+      { "name": "Startseite", "url": "/" },
+      { "name": "Geräte", "url": "/geraete/" },
+      { "name": "Windows & Mac", "url": "/geraete/windows-mac/" }
+    ],
+    "summary": "Auf dieser Seite erfährst du, wie du IPTV-Playlists auf Windows-Rechnern und Macs mit Programmen wie VLC Media Player, Kodi oder speziellen Desktop-Apps öffnest. Sie richtet sich an Nutzer in Deutschland, die im Arbeitszimmer, am Laptop oder auf Reisen fernsehen möchten.",
+    "ctaPrimary": "Pakete vergleichen",
+    "ctaPrimaryUrl": "/pakete/",
+    "sections": [
+      {
+        "id": "desktop-player",
+        "heading": "Wie öffnest du eine M3U-Playlist in VLC auf Windows oder Mac?",
+        "directAnswer": "Öffne VLC, wähle Medien > Netzwerkstream öffnen (oder Wiedergabeliste anzeigen) und füge deine M3U-URL oder lokale Datei ein.",
+        "bodyHtml": "<ol><li>Lade den offiziellen VLC Media Player von VideoLAN herunter und installiere ihn.</li><li>Starte VLC, öffne die Wiedergabelisten-Ansicht (Strg+L unter Windows bzw. Cmd+Alt+P auf dem Mac) und lade deine M3U-Datei oder Netzwerk-URL.</li><li>Für eine komfortablere TV-Oberfläche mit EPG kannst du Kodi samt offiziellem Add-on <em>PVR IPTV Simple Client</em> einrichten.</li></ol><p>Einen Vergleich mehrerer Programme für den PC findest du in unseren Blog-Beiträgen <a href=\"/blog/iptv-app-windows-pc-vergleich/\">Die besten IPTV Apps für Windows</a> und <a href=\"/blog/am-pc-fernsehen-iptv-browser-player/\">Am PC fernsehen</a>.</p>"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Belastet IPTV-Streaming einen normalen Office-Laptop stark?",
+        "a": "Nein. Moderne Laptops dekodieren HD- und FHD-Streams problemlos per Hardwarebeschleunigung. Erst bei 4K-HDR-Inhalten lohnt sich ein Blick auf die GPU-Auslastung."
+      }
+    ]
+  },
+  {
+    "slug": "/geraete/mag-enigma2/",
+    "title": "IPTV auf MAG Box, Enigma2 & Formuler | GERIPTV Guide",
+    "metaDescription": "Einrichtung von IPTV auf MAG Set-Top-Boxen, Enigma2-Receivern und Formuler-Geräten: MAC-Adresse, Portal-URL, M3U-Einbindung und Praxistipps.",
+    "eyebrow": "Geräte-Anleitung · Receiver",
+    "h1": "IPTV auf MAG Box, Enigma2 und Formuler einrichten",
+    "heroImage": "/assets/images/cat-live-tv.jpg",
+    "heroAlt": "Fernseher mit Set-Top-Box-Setup für IPTV-Live-Programme",
+    "breadcrumb": [
+      { "name": "Startseite", "url": "/" },
+      { "name": "Geräte", "url": "/geraete/" },
+      { "name": "MAG & Enigma2", "url": "/geraete/mag-enigma2/" }
+    ],
+    "summary": "Dieser Leitfaden erläutert die Einrichtung von dedizierten IPTV-Set-Top-Boxen wie MAG, Formuler und Linux-Receivern mit Enigma2. Er ist für Zuschauer in Deutschland gedacht, die ein klassisches Receiver-Gefühl mit physischer Fernbedienung und LAN-Anschluss bevorzugen.",
+    "ctaPrimary": "Pakete ansehen",
+    "ctaPrimaryUrl": "/pakete/",
+    "sections": [
+      {
+        "id": "mag-setup",
+        "heading": "Wie richtest du eine MAG Set-Top-Box ein?",
+        "directAnswer": "Schließe die Box per LAN an, trage die Portal-URL in den Systemeinstellungen unter Portale ein und gib deine MAC-Adresse bei der Aktivierung an.",
+        "bodyHtml": "<ol><li>Notiere die MAC-Adresse auf der Unterseite deiner MAG-Box (beginnt meist mit 00:1A:79).</li><li>Öffne auf der Box <em>Settings > System Settings > Servers > Portals</em> und trage den Portal-Namen sowie die bereitgestellte Portal-URL ein.</li><li>Speichere die Einstellungen und starte das Portal neu, damit Senderliste und EPG geladen werden.</li></ol><p>Sowohl unser Standard- als auch unser Premium-Tarif unterstützen das MAG-Format ausdrücklich. Alle Details findest du auf der <a href=\"/pakete/\">Paketseite</a> und in der <a href=\"/geraete/\">allgemeinen Geräte-Übersicht</a>.</p>"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Unterstützt GERIPTV auch das MAG-Format?",
+        "a": "Ja. Beide Pakete (Standard und Premium) beinhalten ausdrücklich M3U- und MAG-Format."
+      }
+    ]
+  },
+  {
+    "slug": "/internetgeschwindigkeit-fuer-iptv/",
+    "title": "Internetgeschwindigkeit für IPTV: HD & 4K | GERIPTV",
+    "metaDescription": "Wie schnell muss das Internet für IPTV in Deutschland sein? Richtwerte für SD, HD, Full HD und 4K, Multi-Device-Rechnung, LAN vs. WLAN und FRITZ!Box-Tipps.",
+    "eyebrow": "Netzwerk & Bandbreite",
+    "h1": "Internetgeschwindigkeit für IPTV: Richtwerte für HD bis 4K",
+    "heroImage": "/assets/images/devices-showcase.jpg",
+    "heroAlt": "Netzwerkfähige Streaming-Geräte für stabiles HD- und 4K-IPTV im Heimnetz",
+    "breadcrumb": [
+      { "name": "Startseite", "url": "/" },
+      { "name": "Internetgeschwindigkeit für IPTV", "url": "/internetgeschwindigkeit-fuer-iptv/" }
+    ],
+    "summary": "Diese Seite beantwortet mit realistischen Praxiswerten, wie viele Mbit/s du für ruckelfreies IPTV in SD, HD, Full HD und 4K brauchst und wie du dein Heimnetz optimierst. Sie richtet sich an Haushalte in Deutschland mit einem oder mehreren gleichzeitigen Bildschirmen.",
+    "ctaPrimary": "Pakete prüfen",
+    "ctaPrimaryUrl": "/pakete/",
+    "sections": [
+      {
+        "id": "bandbreite-tabelle",
+        "heading": "Wie viel Mbit/s brauchst du für IPTV in SD, HD, Full HD und 4K?",
+        "directAnswer": "Offizielle Mindestwerte von Netflix und YouTube starten bei 3 bis 5 Mbit/s für HD/Full HD und 15 bis 20 Mbit/s für 4K; für Live-IPTV mit Puffer empfehlen sich in der Praxis höhere Reserven.",
+        "bodyHtml": "<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th>Qualitätsstufe</th><th>Richtwert Netflix / YouTube</th><th>Empfohlene Reserve für Live-IPTV (1 Gerät)</th><th>Haushalt mit 2–3 parallelen Streams</th></tr></thead><tbody><tr><td>SD (480p)</td><td>ca. 1 Mbit/s</td><td>5 Mbit/s</td><td>16 Mbit/s</td></tr><tr><td>HD (720p)</td><td>2,5–3 Mbit/s</td><td>10 Mbit/s</td><td>25–30 Mbit/s</td></tr><tr><td>Full HD (1080p)</td><td>5 Mbit/s</td><td>20 Mbit/s</td><td>50 Mbit/s</td></tr><tr><td>4K UHD (2160p)</td><td>15–20 Mbit/s</td><td>35–50 Mbit/s</td><td>100 Mbit/s+</td></tr></tbody></table></div><p>Deine reale Leitungsgeschwindigkeit in Deutschland kannst du kostenlos mit der offiziellen <a href=\"https://www.breitbandmessung.de/\" target=\"_blank\" rel=\"noopener noreferrer\">Breitbandmessung der Bundesnetzagentur</a> prüfen. Die Referenzwerte der Streaming-Anbieter stammen aus der <a href=\"https://help.netflix.com/de/node/306\" target=\"_blank\" rel=\"noopener noreferrer\">Netflix-Hilfe</a> und der <a href=\"https://support.google.com/youtube/answer/78358?hl=de\" target=\"_blank\" rel=\"noopener noreferrer\">YouTube-Hilfe</a>.</p>"
+      },
+      {
+        "id": "lan-vs-wlan",
+        "heading": "LAN oder WLAN: Was verhindert Pufferzeiten besser?",
+        "directAnswer": "Ein direktes LAN-Kabel liefert die geringsten Schwankungen und ist für 4K-Fernseher und Live-Sport klar überlegen.",
+        "bodyHtml": "<p>Wenn ein Kabel nicht durch die Wohnung verlegt werden kann, nutze das 5-GHz-Band deines Routers (bei FRITZ!Box kannst du Streaming-Geräte unter <em>Internet > Filter > Priorisierung</em> als Echtzeit-Anwendung bevorzugen) oder ein Mesh-System mit sauberem Standort. Prüfe danach auch die Geräte-Tipps auf der <a href=\"/geraete/\">Geräte-Übersicht</a> oder lies im Blog mehr zu <a href=\"/blog/iptv-4k-voraussetzungen-qualitaet/\">IPTV 4K Voraussetzungen und Qualität</a>.</p>"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Reicht ein 50-Mbit/s-DSL-Anschluss für IPTV in Deutschland?",
+        "a": "Für ein einzelnes 4K-Gerät oder zwei bis drei parallele Full-HD-Streams genügt ein stabiler 50-Mbit/s-Anschluss in der Regel gut, solange nicht zeitgleich große Downloads laufen."
+      },
+      {
+        "q": "Warum ruckelt der Stream trotz schnellem Internet-Tarif?",
+        "a": "Häufig liegen Ursachen im Heimnetz: schwaches 2,4-GHz-WLAN, dicke Wände, parallele Cloud-Backups oder veraltete App-Caches auf dem Fernseher."
+      }
+    ]
+  },
+  {
+    "slug": "/services/",
+    "title": "IPTV Services Deutschland: Support & Setup | GERIPTV",
+    "metaDescription": "Überblick über alle GERIPTV Services in Deutschland: sofortige Aktivierung, M3U- und MAG-Bereitstellung, EPG, Updates, AntiFreeze und WhatsApp-Hilfe.",
+    "eyebrow": "Unsere Services",
+    "h1": "GERIPTV Services für einen einfachen Start in Deutschland",
+    "heroImage": "/assets/images/devices-showcase.jpg",
+    "heroAlt": "Verschiedene Endgeräte mit aufgeräumter Einrichtung für IPTV Services",
+    "breadcrumb": [
+      { "name": "Startseite", "url": "/" },
+      { "name": "Services", "url": "/services/" }
+    ],
+    "summary": "Diese Seite fasst die konkreten Serviceleistungen rund um deinen GERIPTV Zugang zusammen, von der Aktivierung bis zur Geräte-Orientierung. Sie richtet sich an Interessenten in Deutschland, die Wert auf klaren Ablauf und direkten Ansprechpartner über WhatsApp legen.",
+    "ctaPrimary": "Über WhatsApp anfragen",
+    "ctaPrimaryWa": "general",
+    "sections": [
+      {
+        "id": "service-bausteine",
+        "heading": "Welche Leistungen sind in jedem GERIPTV Paket enthalten?",
+        "directAnswer": "Sofortige Aktivierung, kostenlose TV- und VOD-Updates, AntiFreeze-Technologie, EPG-Unterstützung, M3U- und MAG-Format sowie 99 % Server-Uptime sind fest in Standard und Premium enthalten.",
+        "bodyHtml": "<ul><li>Direkter WhatsApp-Kontakt ohne lange Ticket-Schlangen oder Kontaktformulare.</li><li>Unterstützung bei der Wahl des passenden Formats (M3U-Playlist oder MAG-Portal).</li><li>Transparente Laufzeiten von 1, 3, 6 oder 12 Monaten für 1 bis 5 Geräte auf der <a href=\"/pakete/\">Paketseite</a>.</li><li>Klare Schritt-für-Schritt-Hilfen in der <a href=\"/geraete/\">Geräte-Übersicht</a> und im <a href=\"/blog/\">Blog</a>.</li></ul>"
+      },
+      {
+        "id": "ablauf-4-schritte",
+        "heading": "Wie startest du in vier einfachen Schritten?",
+        "directAnswer": "Gerät prüfen, Paket oder Testzugang über WhatsApp anfragen, Zugangsdaten in deine Player-App eintragen und direkt loslegen.",
+        "bodyHtml": "<p>Schau vorab kurz auf unsere <a href=\"/internetgeschwindigkeit-fuer-iptv/\">Bandbreiten-Empfehlungen</a>, damit dein Heimnetz für HD oder 4K bereit ist. Offene Rückfragen klären wir kompakt auf der <a href=\"/faq/\">FAQ-Seite</a> oder direkt im WhatsApp-Chat.</p>"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Gibt es bei GERIPTV ein Ticket-System oder Kontaktformular?",
+        "a": "Nein. Die gesamte Kommunikation zu Testzugängen, Bestellungen und Fragen läuft unkompliziert über WhatsApp."
+      }
+    ]
+  },
+  {
+    "slug": "/faq/",
+    "title": "IPTV FAQ Deutschland: Häufige Fragen & Hilfe | GERIPTV",
+    "metaDescription": "Antworten auf häufige Fragen zu GERIPTV in Deutschland: Pakete, Preise, 1–5 Geräte, EPG, Testzugang, M3U/MAG, Internetgeschwindigkeit und WhatsApp-Kontakt.",
+    "eyebrow": "Häufige Fragen",
+    "h1": "IPTV FAQ Deutschland: Klare Antworten zu GERIPTV",
+    "breadcrumb": [
+      { "name": "Startseite", "url": "/" },
+      { "name": "FAQ", "url": "/faq/" }
+    ],
+    "summary": "In dieser FAQ-Übersicht findest du direkte Antworten auf die wichtigsten Fragen zu Tarifen, Geräten, Einrichtung, Testzugängen und Netzwerk-Voraussetzungen. Sie hilft Interessenten in Deutschland, alle Details vor einer Anfrage per WhatsApp auf einen Blick zu prüfen.",
+    "ctaPrimary": "Frage per WhatsApp stellen",
+    "ctaPrimaryWa": "general",
+    "sections": [
+      {
+        "id": "faq-orientierung",
+        "heading": "Wo findest du tiefergehende Anleitungen?",
+        "directAnswer": "Neben den kurzen Antworten unten bieten unsere Geräte-Unterseiten und der Ratgeber-Blog ausführliche Schritt-für-Schritt-Guides.",
+        "bodyHtml": "<p>Für konkrete Preise und die Mehrgeräte-Tabelle wechsle zu den <a href=\"/pakete/\">GERIPTV Paketen</a>. Technische Einrichtungshilfen stehen unter <a href=\"/geraete/\">Geräte &amp; Apps</a> sowie im <a href=\"/blog/\">IPTV-Blog</a> bereit.</p>"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Was unterscheidet das Standard-Paket vom Premium-Paket?",
+        "a": "Standard bietet +17.000 weltweite Sender sowie +100.000 Filme und Serien in FHD & HD ab $13.99/Monat. Premium bietet +33.000 weltweite Sender sowie +120.000 Filme und Serien inklusive 4K-Qualität ab $16.99/Monat."
+      },
+      {
+        "q": "Für welche Laufzeiten sind die Tarife buchbar?",
+        "a": "Beide Pakete stehen für 1 Monat, 3 Monate, 6 Monate und 12 Monate bereit. Bei 12 Monaten erhältst du den besten monatlichen Effektivpreis (Standard $5.42/mo, Premium $6.67/mo für 1 Gerät)."
+      },
+      {
+        "q": "Wie viele Geräte kann ich gleichzeitig verbinden?",
+        "a": "Unsere Tariftabellen decken 1 bis 5 gleichzeitige Geräte ab. Größere Varianten über 5 Geräte bieten wir bewusst nicht an."
+      },
+      {
+        "q": "Wie bestelle ich ein Paket oder einen Testzugang?",
+        "a": "Klicke auf den gewünschten WhatsApp-Button. Es öffnet sich direkt der Chat mit GERIPTV (+1 (209) 755-9199) und einer vorformulierten Nachricht."
+      },
+      {
+        "q": "Gibt es ein Kontaktformular oder einen E-Mail-Support?",
+        "a": "Nein. WhatsApp ist unser einziger aktiver Kontakt-, Bestell- und Support-Kanal, damit Anfragen schnell und direkt beantwortet werden."
+      },
+      {
+        "q": "Welche Formate und Apps werden unterstützt?",
+        "a": "Standard und Premium liefern M3U- und MAG-Unterstützung. Kompatible Player sind unter anderem IPTV Smarters, TiviMate, IBO Player, Smart IPTV, XCIPTV, Kodi und VLC."
+      },
+      {
+        "q": "Welche Internetgeschwindigkeit empfiehlt ihr für HD und 4K?",
+        "a": "Plane als Praxisreserve rund 10 Mbit/s für HD, 20 Mbit/s für Full HD und 35–50 Mbit/s für 4K pro aktivem Bildschirm ein."
+      },
+      {
+        "q": "Ist ein TV-Guide (EPG) enthalten?",
+        "a": "Ja, der elektronische Programmführer (EPG) gehört in beiden Plänen fest zum Leistungsumfang."
+      },
+      {
+        "q": "Funktionieren die Pakete auch außerhalb Deutschlands?",
+        "a": "Ja, beide Pläne enthalten weltweiten Zugriff, sodass du deinen Zugang auch auf Reisen nutzen kannst."
+      },
+      {
+        "q": "Ist IPTV als Technik in Deutschland legal?",
+        "a": "Ja, IPTV ist ein standardmäßiges Internet-Übertragungsverfahren. Entscheidend ist immer die Lizenzierung der genutzten Inhalte. Details liest du in unserem Rechts-Ratgeber im Blog."
+      }
+    ]
+  },
+  {
+    "slug": "/ueber-uns/",
+    "title": "Über GERIPTV: Informationen für Deutschland | GERIPTV",
+    "metaDescription": "Erfahre mehr über GERIPTV für Deutschland: unser Angebot in Standard & Premium, transparente Kontaktangaben, Werte und Fokus auf klare Ratgeber.",
+    "eyebrow": "Über uns",
+    "h1": "Über GERIPTV: Klare Pakete und Ratgeber für Deutschland",
+    "breadcrumb": [
+      { "name": "Startseite", "url": "/" },
+      { "name": "Über uns", "url": "/ueber-uns/" }
+    ],
+    "summary": "Auf dieser Seite stellen wir GERIPTV als Organisation mit Fokus auf den deutschen Markt vor und fassen alle offiziellen Kerndaten konsistent zusammen. Sie dient Besuchern und Partnern als transparente Informationsquelle über Angebot, Kontaktwege und redaktionelle Maßstäbe.",
+    "ctaPrimary": "Kontakt via WhatsApp",
+    "ctaPrimaryWa": "general",
+    "sections": [
+      {
+        "id": "entitaetsdaten",
+        "heading": "Wofür steht GERIPTV in Deutschland?",
+        "directAnswer": "GERIPTV bietet IPTV-Pakete (Standard und Premium) sowie sachliche Einrichtungs- und Technikratgeber speziell für Nutzer in Deutschland.",
+        "bodyHtml": "<p>Unsere Inhalte richten sich an deutschsprachige Haushalte, die Fernsehen über das Internet verstehen, Geräte sauber konfigurieren und zwischen zwei übersichtlichen Tarifen wählen möchten. Statt unübersichtlicher Produktstufen setzen wir bewusst auf genau zwei Pläne mit festen Preisen für 1 bis 5 Geräte.</p><dl class=\"spec-grid\"><div class=\"spec-item\"><dt>Marke / Organisation</dt><dd>GERIPTV</dd></div><div class=\"spec-item\"><dt>Website</dt><dd>https://geriptv.online</dd></div><div class=\"spec-item\"><dt>Zielmarkt</dt><dd>Deutschland (de-DE)</dd></div><div class=\"spec-item\"><dt>Telefon / WhatsApp</dt><dd>+1 (209) 755-9199</dd></div><div class=\"spec-item\"><dt>E-Mail (Impressum)</dt><dd>contact@truwavetv.com</dd></div><div class=\"spec-item\"><dt>Support-Kanal</dt><dd>Ausschließlich WhatsApp</dd></div></dl><p class=\"updated-stamp\">Alle Angaben stimmen mit dem Footer und den strukturierten Organisationsdaten dieser Website überein. Direkt zu den Tarifen geht es unter <a href=\"/pakete/\">IPTV Pakete</a> und zu unseren Ratgebern im <a href=\"/blog/\">Blog</a>.</p>"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Wie erreiche ich GERIPTV am schnellsten?",
+        "a": "Am schnellsten direkt über WhatsApp unter +1 (209) 755-9199. Dort bearbeiten wir Fragen, Testzugänge und Bestellungen."
+      }
+    ]
+  },
+  {
+    "slug": "/kontakt/",
+    "title": "GERIPTV Kontakt: Direkter Support per WhatsApp | DE",
+    "metaDescription": "Kontaktiere GERIPTV direkt über WhatsApp (+1 (209) 755-9199) für Fragen, Testzugänge und Paketbuchungen in Deutschland. Kein Formular, direkter Chat.",
+    "eyebrow": "Kontakt",
+    "h1": "GERIPTV kontaktieren: Direkter Support über WhatsApp",
+    "breadcrumb": [
+      { "name": "Startseite", "url": "/" },
+      { "name": "Kontakt", "url": "/kontakt/" }
+    ],
+    "summary": "Über diese Kontaktseite erreichst du GERIPTV direkt per WhatsApp für allgemeine Rückfragen, kostenlose Testzugänge oder die Bestellung eines Standard- bzw. Premium-Pakets. Sie richtet sich an Besucher in Deutschland, die sofort im Chat Antwort erhalten möchten.",
+    "ctaPrimary": "WhatsApp-Chat starten",
+    "ctaPrimaryWa": "general",
+    "sections": [
+      {
+        "id": "kontakt-kanaele",
+        "heading": "Welcher Kontaktkanal steht bei GERIPTV zur Verfügung?",
+        "directAnswer": "WhatsApp (+1 (209) 755-9199) ist der einzige aktive Kontakt-, Bestell- und Support-Kanal von GERIPTV.",
+        "bodyHtml": "<p>Wir verzichten bewusst auf Kontaktformulare, Warteschlangen und E-Mail-Rückfragen. Wähle einfach den passenden Button unten, dann öffnet sich WhatsApp mit der passenden Vorlage.</p><div class=\"grid-3\"><div class=\"card\"><h3>Allgemeine Frage</h3><p>Du möchtest wissen, ob dein Gerät passt oder wie ein Tarif aufgebaut ist?</p><a class=\"btn btn-navy btn-block\" href=\"WA_GENERAL\" rel=\"noopener noreferrer\">Per WhatsApp fragen</a></div><div class=\"card\"><h3>Kostenloser Test</h3><p>Du möchtest die Qualität zuerst in deinem eigenen Heimnetz testen?</p><a class=\"btn btn-gold btn-block\" href=\"WA_TRIAL\" rel=\"noopener noreferrer\">Test via WhatsApp</a></div><div class=\"card\"><h3>Paket auswählen</h3><p>Alle Laufzeiten (1–12 Monate) und 1–5 Geräte findest du in der Tarifübersicht.</p><a class=\"btn btn-outline btn-block\" href=\"/pakete/\">Zu den Paketen</a></div></div><p class=\"updated-stamp\">Weitere Unternehmensangaben findest du auf <a href=\"/ueber-uns/\">Über uns</a> sowie im <a href=\"/impressum/\">Impressum</a>.</p>"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Welche Daten soll ich bei einer Anfrage bereithalten?",
+        "a": "Nenne idealerweise kurz deinen Gerätetyp (z. B. Smart TV, Fire TV Stick oder Apple TV), ob du M3U oder MAG nutzen möchtest und wie viele parallele Geräte du planst."
+      }
+    ]
+  },
+  {
+    "slug": "/impressum/",
+    "title": "Impressum & Kontaktdaten | GERIPTV für Deutschland",
+    "metaDescription": "Impressum und Kontaktangaben von GERIPTV (geriptv.online) für Deutschland inklusive Telefon/WhatsApp, E-Mail-Adresse und redaktioneller Verantwortung.",
+    "eyebrow": "Rechtliches",
+    "h1": "Impressum von GERIPTV (geriptv.online)",
+    "breadcrumb": [
+      { "name": "Startseite", "url": "/" },
+      { "name": "Impressum", "url": "/impressum/" }
+    ],
+    "summary": "Dieses Impressum dokumentiert die offiziellen Marken- und Kontaktdaten der Website geriptv.online. Es richtet sich an alle Besucher und Behörden, die eine klare Zuordnung von GERIPTV benötigen.",
+    "sections": [
+      {
+        "id": "impressum-angaben",
+        "heading": "Angaben zum Betreiber und Kontakt",
+        "directAnswer": "Verantwortliche Organisation dieser Website ist GERIPTV (geriptv.online).",
+        "bodyHtml": "<dl class=\"spec-grid\"><div class=\"spec-item\"><dt>Marke / Organisation</dt><dd>GERIPTV</dd></div><div class=\"spec-item\"><dt>Domain</dt><dd>https://geriptv.online</dd></div><div class=\"spec-item\"><dt>Telefon / WhatsApp</dt><dd>+1 (209) 755-9199</dd></div><div class=\"spec-item\"><dt>E-Mail (nur Angabe)</dt><dd>contact@truwavetv.com</dd></div><div class=\"spec-item\"><dt>Aktiver Support-Kanal</dt><dd>WhatsApp</dd></div><div class=\"spec-item\"><dt>Redaktion</dt><dd>GERIPTV Redaktion (Organisation)</dd></div></dl><p class=\"updated-stamp\">Für Anfragen nutze bitte ausschließlich unseren <a href=\"/kontakt/\">WhatsApp-Kontakt</a>. Hinweise zur Datenverarbeitung stehen im <a href=\"/datenschutz/\">Datenschutz</a>.</p>"
+      }
+    ]
+  },
+  {
+    "slug": "/datenschutz/",
+    "title": "Datenschutzerklärung & Hinweise | GERIPTV Deutschland",
+    "metaDescription": "Datenschutzerklärung von GERIPTV (geriptv.online): Informationen zu Server-Logs, externer WhatsApp-Weiterleitung, Cookies und Betroffenenrechten.",
+    "eyebrow": "Rechtliches",
+    "h1": "Datenschutzerklärung für geriptv.online",
+    "breadcrumb": [
+      { "name": "Startseite", "url": "/" },
+      { "name": "Datenschutz", "url": "/datenschutz/" }
+    ],
+    "summary": "Diese Datenschutzerklärung erläutert sachlich, welche technischen Daten beim Aufruf von geriptv.online anfallen und wie die Weiterleitung zu WhatsApp abläuft. Sie gilt für alle Besucher dieser Website.",
+    "sections": [
+      {
+        "id": "datenschutz-details",
+        "heading": "Welche Daten verarbeitet diese Website?",
+        "directAnswer": "geriptv.online setzt auf eine schlanke statische Auslieferung ohne eigene Kontaktformulare oder Tracking-Formularspeicher.",
+        "bodyHtml": "<p>Beim Aufruf der Website können technisch erforderliche Server-Logfiles (IP-Adresse, Zeitpunkt, Browser-Typ, aufgerufene URL) kurzzeitig zur Betriebssicherheit verarbeitet werden.</p><p>Wenn du aktiv auf einen WhatsApp-Button klickst, verlässt du geriptv.online und wechselst zu WhatsApp (wa.me). Ab diesem Moment gelten zusätzlich die Datenschutzbestimmungen von WhatsApp. Wir verwenden keine eigenen Anfrageformulare auf dieser Website.</p><p>Weitere rechtliche Angaben findest du im <a href=\"/impressum/\">Impressum</a> und in den <a href=\"/agb/\">AGB</a>.</p>"
+      }
+    ]
+  },
+  {
+    "slug": "/agb/",
+    "title": "Allgemeine Geschäftsbedingungen (AGB) | GERIPTV DE",
+    "metaDescription": "AGB von GERIPTV (geriptv.online): Überblick zu Paketen (Standard & Premium), Laufzeiten, Geräteanzahl (1–5 Geräte) und Kommunikationsweg per WhatsApp.",
+    "eyebrow": "Rechtliches",
+    "h1": "Allgemeine Geschäftsbedingungen für GERIPTV Pakete",
+    "breadcrumb": [
+      { "name": "Startseite", "url": "/" },
+      { "name": "AGB", "url": "/agb/" }
+    ],
+    "summary": "Diese Seite fasst die Nutzungsbedingungen rund um die GERIPTV Tarife, Laufzeiten und die Anbahnung über WhatsApp zusammen. Sie richtet sich an alle Interessenten, die ein Standard- oder Premium-Paket nutzen.",
+    "sections": [
+      {
+        "id": "agb-leistungen",
+        "heading": "Was regeln die AGB zu Laufzeiten und Geräten?",
+        "directAnswer": "Alle Buchungen beziehen sich auf die auf /pakete/ genannten Tarife Standard oder Premium, Laufzeiten von 1, 3, 6 oder 12 Monaten sowie 1 bis 5 parallele Geräte.",
+        "bodyHtml": "<p>Anfragen, Testzugänge und Bestellungen werden direkt per WhatsApp unter +1 (209) 755-9199 abgestimmt. Der Nutzer ist selbst dafür verantwortlich, eine stabile Internetverbindung und kompatible Endgeräte gemäß unserer <a href=\"/geraete/\">Geräte-Übersicht</a> bereitzustellen.</p><p>Sieh dir außerdem die <a href=\"/datenschutz/\">Datenschutzhinweise</a> und das <a href=\"/impressum/\">Impressum</a> an.</p>"
+      }
+    ]
+  }
+]
