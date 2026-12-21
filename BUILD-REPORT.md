@@ -367,7 +367,7 @@ Auf `https://geriptv.com/blog/` bzw. `wp-sitemap-posts-post-1.xml` wurden **14 b
 - **GitHub-Repo:** `https://github.com/Citizen4004/geriptv-online`
 - **Root-Dateien:** `sitemap.xml`, `sitemap-pages.xml`, `sitemap-categories.xml`, `sitemap-posts.xml`, `robots.txt`, `llms.txt` → alle `HTTP 200`; unbekannte URLs → `HTTP 404`
 - **Live-Link-Check:** **141 / 141** Sitemap-URLs → `HTTP/2 200`
-- **Google Search Console:** **Verified** (`HTML tag`, `Google Analytics`); `sitemap.xml` eingereicht (**Status: `Success`**); `/` bereits indexiert. Hinweis: *Request Indexing* für `/`, `/services/`, `/ueber-uns/`, `/kontakt/` meldete **Daily Quota Exceeded** (morgen erneut anstoßen; `/services/`, `/ueber-uns/`, `/kontakt/` haben den Live-URL-Test bestanden).
+- **Google Search Console:** **Verified** (`HTML tag`, `Google Analytics`); `/sitemap.xml` eingereicht (**Status: `Success`**, `21` Seiten + `7` Kategorien = `28`) + `/sitemap-posts.xml` am `2026-12-21` direkt eingereicht (**Status: `Success`**, `113` Beiträge → **141/141 DE-URLs in GSC erfasst**). Live-URL-Inspection (`2026-12-21`): **10/12** Kernseiten bereits `URL is on Google` (`/`, `/pakete/`, `/kontakt/`, `/live-tv/`, `/movies/`, `/series/`, `/sports/`, `/geraete/`, `/blog/`, `/internetgeschwindigkeit-fuer-iptv/`); `/services/` und `/ueber-uns/` erfolgreich per *Request Indexing* eingereiht. `0` manuelle Maßnahmen, `0` Sicherheitsprobleme, `0` Entfernungen. Die `14` URLs unter `Excluded by 'noindex' tag` sind ausschließlich die absichtlich mit `noindex, follow` markierten `/en/`-Seiten.
 - **Google Analytics 4:** Property `geriptv.online` (`570985182`), Measurement ID **`G-KJ5H5G563S`**, `gtag.js` `HTTP 200`, `g/collect` `page_view` `HTTP 204`, Realtime bestätigt (`1` aktiver Nutzer, `first_visit`).
 
 | Live-Seite | Performance | Accessibility | Best Practices | SEO | FCP | LCP | TBT | CLS |
@@ -384,3 +384,46 @@ Das visuelle Design, CSS, Logo, alle Hero-/Geräte-/Kategorie-/App-Bilder, alle 
 - **Section 19:** **Section 6E AI-Citation `<dl>` Spec Grid** (mit dynamischem `<time>`-Datum) statt der statischen Kundenstimmen (`Thomas K. – Berlin` etc.) auf `geriptv.com`, da erfundene Bewertungen unzulässig sind.
 - **Kontakte & Tracking:** Keine `geriptv.com`-UK-Nummer (`447392171242`), kein `onesatiptv@gmail.com`, kein Tawk.to-Chat, kein Kontaktformular, kein `mailto:`-Link.
 - **SEO/AEO-Korrekturen:** `robots.txt` erlaubt AI-Crawler inkl. `OAI-SearchBot`; `llms.txt` vorhanden; defekter Homepage-Link `/internetgeschwindigkeit-fuer-iptv/` führt auf eine echte Seite statt 404; `BlogPosting` sauber von `WebPage` getrennt; 113 Blog-Beiträge (13 gespiegelt + 100 neu).
+
+---
+
+## 7. Post-Launch-Audits & Updates (`2026-12-19` – `2026-12-21`)
+
+### A. Trailing-Slash-Audit & Normalisierung (Commit `4dc69f4`, Run `50475405767`)
+- **Diagnose (GitHub Pages):** Verzeichnis-Routen mit abschließendem `/` liefern direkt `HTTP 200`, ohne `/` erfolgt `HTTP 301` (z. B. `/pakete` → `301` → `/pakete/`). Konvention daher verbindlich **immer mit abschließendem `/`** (außer Root `/`, statischen Dateien wie `.html`/`.xml`/`.txt`/`.webp`/`.css`/`.js`, externen URLs, `wa.me`/`tel:`/`mailto:`, `?query` und `#hash`).
+- **Änderung (`build/build.mjs`):** Zentralen Helper `withTrailingSlash(rawUrl)` sowie `normalizeInternalHrefs(html)` eingebaut und `canonicalUrl()` darüber geleitet; automatische Trailing-Slash- und Canonical/OG-Prüfung in den Build-QA-Block aufgenommen.
+- **Ergebnis:** **0** geänderte HTML-/XML-Dateien (Bestand war bereits konsistent); live ohne Redirect-Follow geprüft: **141/141** Sitemap-URLs `HTTP 200`, **0** `301`/`308`/`404`, **0** Canonical-Mismatches.
+
+### B. Entduplizierung, Bereinigung & Ausbau dünner Seiten (Commit `ff7e86f`, Run `50740209974`)
+- **Startseite komplett eigenständig umgeschrieben (`_data/ref-sections.json`, `build/build.mjs`):** Design, CSS, Sektionen, SVGs, Bilder und Layout blieben unverändert; alle Texte sind neu auf Deutschland (`de-DE`) ausgerichtet.
+  - **5-Gramm-Überlappung vs `https://geriptv.com/`:** von **74,1 %** auf **3,6 %** (gesamtes HTML) bzw. **2,9 %** (`<main>`) gesenkt.
+  - **Altlasten entfernt (`0` Treffer live):** Schweiz-Slides im Hero durch Deutschland-Texte ersetzt; Rechen-/Ersetzungsfehler `133.000+` behoben (jetzt konsistent `+17.000`/`+100.000` Standard, `+33.000`/`+120.000` Premium); statische `★★★★★ Vertrauen aus ganz Deutschland`-Zeile entfernt; `Kontaktformular`- und `E-Mail oder WhatsApp`-Hinweise entfernt (WhatsApp `+1 (209) 755-9199` durchgängig als einziger Kontaktweg, auch in Section 13); englische Referenz-Blogkarten (`IPTV in Germany: A 2026 Guide...`, `IPTV Germany App Setup Guide...`) samt alten Daten durch echte deutsche Blogbeiträge ersetzt; nachgestellte `" +"`-Zeichen aus `homeFaqs` (Schema) bereinigt.
+- **16 dünne DE-Kern- und Geräteseiten erweitert (`_data/pages.json`):** Praktische Abschnitte, Tabellen, interne Links und FAQs ergänzt (Rechtsseiten `impressum` `90w`, `datenschutz` `120w`, `agb` `113w` bewusst schlank und faktenbasiert belassen).
+  - Neue `<main>`-Wortzahlen: `live-tv` `665w`, `movies` `616w`, `smart-tv` `595w`, `fire-tv-stick` `584w`, `geraete` `581w`, `sports` `542w`, `internetgeschwindigkeit-fuer-iptv` `521w`, `series` `518w`, `apple-tv` `517w`, `android-tv` `508w`, `faq` `503w`, `services` `476w`, `windows-mac` `469w`, `mag-enigma2` `449w`, `kontakt` `449w`, `ueber-uns` `414w`, `pakete` `878w`.
+- **13 gespiegelte Blogbeiträge gegen `geriptv.com` geprüft:** **0,0 %–0,7 %** 5-Gramm-Überlappung (komplett eigenständig); alle **113** Blogbeiträge liegen bei `1.255–1.598` Wörtern (`<main>`, Median `1.344w`) und **0** internen Duplikat-Paaren ≥ `0,08` Jaccard.
+- **`_data/site.json`:** `lastUpdated` wahrheitsgemäß auf `2026-12-21` (`21. Dezember 2026`) gesetzt.
+
+### C. Finales SEO/AEO/GEO-Feintuning (Commit `cf81841`, Run `50742844072`)
+- **Homepage-H1:** `IPTV-Anbieter in Deutschland: Sender, Filme und Serien` (teilt Kernbegriff mit `<title>` `IPTV Anbieter Deutschland: Live-TV, 4K & Tarife | GERIPTV`, kein Duplikat).
+- **Perplexity-Anker & Frage-H2s auf `/`:** **14** von **26** H2s mit `id="..."`-Attribut, **12** als Frage formuliert.
+- **Sitewide Pre-Footer-CTA (`renderFinalCta()` in `build/build.mjs`):** Auf `"Fragen zu Tarif, Gerät oder Testzugang?"` umgestellt (`0` Resttreffer von `"Bereit für dein GERIPTV Erlebnis?"`).
+
+### D. Gesamt-Prüfstand (`2026-12-21`, alle 164 HTML-Dateien + Live-Check)
+| Prüfpunkt | Ergebnis |
+|---|---|
+| `node build/build.mjs` | `QA CHECKS: ALL PASSED (0 issues)!` |
+| HTML-Dateien gesamt | **164** (`1` Home, `20` DE Core/Geräte, `7` Hubs, `113` Posts, `22` EN `noindex`, `1` `404.html`) |
+| Titel (50–60 Zeichen) / Duplikate | **0** Ausreißer / **0** Duplikate |
+| Meta-Descriptions (140–160 Zeichen) / Duplikate | **0** Ausreißer / **0** Duplikate |
+| H1 ≠ 1 / Orphan DE-Seiten | **0** / **0** |
+| JSON-LD gültig / Schema-Trennung | **164/164** gültig (`0` `WebPage` auf Posts, `0` `BlogPosting` auf Core/Hub) |
+| Core/Geräte-Abschnitte mit Frage-H2 & `directAnswer` | **57/57** |
+| KI-Tell-Wörter (DE) / Em-Dashes (`/`) | **0** / **0** |
+| `mailto:` / `<form>` / Referenz-Leaks | **0** / **0** / **0** |
+| Live-Sitemap-Check (ohne Redirect-Follow) | **141/141** `HTTP 200` (`0` Redirects/404, `0` Canonical-Mismatches) |
+| GSC Sitemaps & Core-URL-Inspection | `sitemap.xml` (`28`) + `sitemap-posts.xml` (`113`) = **141** (`Success`); **10/12** Core-DE-Seiten `URL is on Google`, `/services/` & `/ueber-uns/` angefordert |
+
+### Bekannte offene Punkte
+- **Live-Lighthouse Performance auf `/`:** Zuletzt mit GA4 `gtag.js` bei **84** (`TBT 440 ms`, `FCP 1.2 s`, `LCP 2.9 s`, `CLS 0`; A11y/BP/SEO `100`).
+- **Aggregierter GSC-Bericht „Seiten“:** Hinkt zeitlich hinterher (`Last update: 12/18/26`); `14` `Excluded by 'noindex' tag` betreffen ausschließlich die absichtlichen `/en/`-Seiten (kein *Validate Fix* auslösen).
+- **Indexierungszeit bei neuer Domain:** Alle 113 Blogbeiträge gingen am `2026-12-19` live; Google verarbeitet neue Artikel aus `sitemap-posts.xml` üblicherweise über mehrere Tage bis Wochen.
