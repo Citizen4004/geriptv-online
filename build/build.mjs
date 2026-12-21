@@ -346,9 +346,9 @@ function renderFinalCta(isEn = false) {
   return `<section class="final-cta">
   <div class="container final-cta-shell">
     <div class="final-cta-copy">
-      <span class="eyebrow">${isEn ? "YOUR NEXT TV EVENING" : "DEIN NÄCHSTER FERNSEHABEND"}</span>
-      <h2>${isEn ? `Ready for your ${site.brand} experience?` : `Bereit für dein ${site.brand} Erlebnis?`}</h2>
-      <p>${isEn ? "Test live TV, sports, movies and series on your main screen, then pick the plan that fits your household." : "Teste Live-TV, Sport, Filme und Serien auf deinem wichtigsten Gerät und vergleiche danach das passende Paket."}</p>
+      <span class="eyebrow">${isEn ? "YOUR NEXT TV EVENING" : "BEREIT FÜR DEN START"}</span>
+      <h2>${isEn ? `Ready for your ${site.brand} experience?` : "Fragen zu Tarif, Gerät oder Testzugang?"}</h2>
+      <p>${isEn ? "Test live TV, sports, movies and series on your main screen, then pick the plan that fits your household." : "Fordere einen Testzugang für dein Wunschgerät an oder vergleiche Standard und Premium direkt in der Tarifmatrix."}</p>
       <div class="final-cta-benefits">
         <span><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="14" rx="2"/><path d="M8 22h8M12 18v4"/></svg><b>${isEn ? "1–5 Devices" : "1–5 Geräte"}</b></span>
         <span><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m13 2-8 12h7l-1 8 8-12h-7l1-8Z"/></svg><b>${isEn ? "Instant Activation" : "Sofortige Aktivierung"}</b></span>
@@ -580,8 +580,8 @@ function buildHome() {
 
   // Section 1 (Hero): add compact key-takeaway bar inside Slide 1 copy right after H1 + ensure H1 visible
   secs[0] = secs[0].replace(
-    "<h1>IPTV in Deutschland: Sender, Filme und Serien im Überblick</h1>",
-    `<h1>IPTV in Deutschland: Sender, Filme und Serien im Überblick</h1><div class="ger-takeaway">GERIPTV bietet Haushalten in Deutschland die festen Pakete Standard (+17.000 Sender, ab $13.99) und Premium (+33.000 Sender inkl. 4K, ab $16.99) für 1 bis 5 Geräte. Diese Startseite richtet sich an Zuschauer, die Angebot, Kompatibilität und WhatsApp-Support vor dem Start prüfen möchten.</div>`
+    "<h1>IPTV-Anbieter in Deutschland: Sender, Filme und Serien</h1>",
+    `<h1>IPTV-Anbieter in Deutschland: Sender, Filme und Serien</h1><div class="ger-takeaway">GERIPTV bietet Haushalten in Deutschland die festen Pakete Standard (+17.000 Sender, ab $13.99) und Premium (+33.000 Sender inkl. 4K, ab $16.99) für 1 bis 5 Geräte. Diese Startseite richtet sich an Zuschauer, die Angebot, Kompatibilität und WhatsApp-Support vor dem Start prüfen möchten.</div>`
   );
 
   // Section 2 (Stats): strip embedded <style> tags (already loaded via ref-custom.css)
@@ -592,7 +592,7 @@ function buildHome() {
   <div class="container">
     <div class="section-head">
       <span class="eyebrow">Pakete &amp; Laufzeiten</span>
-      <h2>Wähle dein IPTV Paket und deine Laufzeit</h2>
+      <h2 id="iptv-preise-laufzeiten">Welches IPTV-Paket und welche Laufzeit passen zu dir?</h2>
       <p>Vergleiche Standard und Premium für 1 bis 5 Geräte. Alle Bestellungen und Testanfragen laufen direkt per WhatsApp.</p>
     </div>
     ${renderPricingSection("home-pricing")}
