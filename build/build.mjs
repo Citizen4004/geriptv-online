@@ -580,15 +580,12 @@ function buildHome() {
 
   // Section 1 (Hero): add compact key-takeaway bar inside Slide 1 copy right after H1 + ensure H1 visible
   secs[0] = secs[0].replace(
-    "<h1>IPTV Deutschland: Live-TV, Filme und Serien</h1>",
-    `<h1>IPTV Deutschland: Live-TV, Filme und Serien</h1><div class="ger-takeaway">GERIPTV bietet Haushalten in Deutschland die festen Pakete Standard (+17.000 Sender, ab $13.99) und Premium (+33.000 Sender inkl. 4K, ab $16.99) für 1 bis 5 Geräte. Diese Startseite richtet sich an Zuschauer, die Angebot, Kompatibilität und WhatsApp-Support vor dem Start prüfen möchten.</div>`
+    "<h1>IPTV in Deutschland: Sender, Filme und Serien im Überblick</h1>",
+    `<h1>IPTV in Deutschland: Sender, Filme und Serien im Überblick</h1><div class="ger-takeaway">GERIPTV bietet Haushalten in Deutschland die festen Pakete Standard (+17.000 Sender, ab $13.99) und Premium (+33.000 Sender inkl. 4K, ab $16.99) für 1 bis 5 Geräte. Diese Startseite richtet sich an Zuschauer, die Angebot, Kompatibilität und WhatsApp-Support vor dem Start prüfen möchten.</div>`
   );
-  // Swap Hero "24/7 Support" link or action buttons cleanly (keep exact layout!)
 
-  // Section 2 (Stats): strip embedded <style> tags (already loaded via ref-custom.css) & update 20.000+ -> 33.000+
-  secs[1] = secs[1]
-    .replace(/<style[\s\S]*?<\/style>/gi, "")
-    .replace("20.000+", "33.000+");
+  // Section 2 (Stats): strip embedded <style> tags (already loaded via ref-custom.css)
+  secs[1] = secs[1].replace(/<style[\s\S]*?<\/style>/gi, "");
 
   // Section 5 (#packages): replace with our Section 7C ONE Standard/Premium switcher inside exact .home-pricing-section
   secs[4] = `<section class="section home-pricing-section home-pricing-early" id="packages">
@@ -601,9 +598,6 @@ function buildHome() {
     ${renderPricingSection("home-pricing")}
   </div>
 </section>`;
-
-  // Section 6 (Intro): align channel stat 20.000 -> 33.000
-  secs[5] = secs[5].replace("20.000+", "33.000+");
 
   // Section 19: replace fabricated reference testimonials with Section 6E AI-Citation <dl> spec grid
   secs[18] = `<section class="section section-soft" id="geriptv-spezifikationen">
