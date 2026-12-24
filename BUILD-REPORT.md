@@ -5,7 +5,7 @@
 - **Referenz-Domain:** `https://geriptv.com`
 - **Zielmarkt / Sprache:** Deutschland (`de-DE`, `hreflang="de-DE"`)
 - **Kontakt / WhatsApp:** `+1 (209) 755-9199` (`https://wa.me/12097559199?text=...`) — einziger aktiver Kontakt-, Test- und Bestellkanal (kein Formular, kein `mailto:`-Link)
-- **E-Mail (Impressum / Schema-Angabe):** `contact@iptvsubscription.store`
+- **E-Mail (Impressum / Schema-Angabe):** `contact@geriptv.online`
 - **Tarifsystem:** Fixed Section 7C — Standard (+17.000 Sender, +100.000 Filme/Serien, FHD & HD) & Premium (+33.000 Sender, +120.000 Filme/Serien, 4K/FHD/HD), 1–5 Geräte, einheitlicher Umschalter.
 - **Build-Datum / Zuletzt aktualisiert:** `2026-12-19`
 - **Veröffentlichter Gesamtstand:** 1 Startseite + 14 Core-Seiten + 6 Geräte-Unterseiten + 1 `/blog/` + 6 Kategorie-Hubs + **13 gespiegelte Blog-Beiträge** + **100 neue Blog-Beiträge (Batches 1–5)** + `404.html` = **142 HTML-Seiten**
@@ -180,7 +180,7 @@ Auf `https://geriptv.com/blog/` bzw. `wp-sitemap-posts-post-1.xml` wurden **14 b
 | `/internetgeschwindigkeit-fuer-iptv/` | internetgeschwindigkeit fuer iptv / bandbreite 4k streaming | Referenz-Homepage verlinkt auf diese URL, liefert aber HTTP 404! Offizielle Netflix-/YouTube-/Bundesnetzagentur-Werte. | bundesnetzagentur.de, breitbandmessung.de, help.netflix.com, wieistmeineip.de, geriptv.com (404) | Kritischer technischer Fehler auf geriptv.com — totes Linkziel direkt auf der Startseite. | Vollwertiger Technik-Ratgeber mit offiziellen Bandbreiten-Richtwerten (Netflix/YouTube), Praxis-Puffer für Haushalte mit 1–5 Geräten, LAN-vs.-WLAN-Vergleich, FRITZ!Box-Tipps und Verweis auf die Bundesnetzagentur-Breitbandmessung. |
 | `/services/` | iptv services deutschland / einrichtungshilfe support | Referenz-Seitenstruktur (/services/) | geriptv.com/services/ | Allgemeine Floskeln statt konkreter Prozessbeschreibung für Aktivierung, M3U/MAG-Format, EPG-Einrichtung und WhatsApp-Hilfe. | Klare Service-Seite mit realen Leistungsbausteinen passend zu Standard & Premium, Ablauf in 4 Schritten und direktem WhatsApp-Support-Button. |
 | `/faq/` | iptv faq deutschland | Referenz-Seitenstruktur (/faq/) | geriptv.com/faq/, iptv-anbieter.info | Viele Fragen auf geriptv.com bleiben vage; wichtige Themen wie Urheberrecht, Testzugänge, Multi-Device und WhatsApp-Bestellablauf fehlen kompakt. | Strukturierte FAQ-Zentrale mit 14 echten, präzisen Q&A-Einträgen, thematischer Gruppierung, direkter Antwort zuerst und synchronem FAQPage-Schema. |
-| `/ueber-uns/ & /kontakt/ & Rechtliches` | ueber geriptv / geriptv kontakt | Referenz-Seitenstruktur (/ueber-uns/, /kontakt/, /datenschutz/, /agb/, /impressum/) | geriptv.com | Auf geriptv.com gibt es inkonsistente Kontaktangaben (support@geriptv.com vs. onesatiptv@gmail.com + UK-Nummer) und ein klassisches Anfrageformular. | Konsistente Entitätsdaten über Über-uns, Footer, Impressum und Organization-Schema (GERIPTV, contact@iptvsubscription.store, +1 (209) 755-9199, WhatsApp als einziger Kontakt-/Support-Kanal ohne Formular oder mailto-Link). |
+| `/ueber-uns/ & /kontakt/ & Rechtliches` | ueber geriptv / geriptv kontakt | Referenz-Seitenstruktur (/ueber-uns/, /kontakt/, /datenschutz/, /agb/, /impressum/) | geriptv.com | Auf geriptv.com gibt es inkonsistente Kontaktangaben (support@geriptv.com vs. onesatiptv@gmail.com + UK-Nummer) und ein klassisches Anfrageformular. | Konsistente Entitätsdaten über Über-uns, Footer, Impressum und Organization-Schema (GERIPTV, contact@geriptv.online, +1 (209) 755-9199, WhatsApp als einziger Kontakt-/Support-Kanal ohne Formular oder mailto-Link). |
 
 ### Gespiegelte Blog-Beiträge
 
@@ -346,7 +346,7 @@ Auf `https://geriptv.com/blog/` bzw. `wp-sitemap-posts-post-1.xml` wurden **14 b
 - [x] llms.txt present at root and accurate to what the site offers (113 veröffentlichte Ratgeber)
 - [x] All pages self-canonical + `hreflang="de-DE"`
 - [x] All JSON-LD parses validly, author/publisher consistent (`Organization`: `GERIPTV`)
-- [x] Email, phone, and WhatsApp number belong strictly to copy website (`contact@iptvsubscription.store`, `+1 (209) 755-9199`, 0 Referenz-Leaks)
+- [x] Email, phone, and WhatsApp number belong strictly to copy website (`contact@geriptv.online`, `+1 (209) 755-9199`, 0 Referenz-Leaks)
 - [x] No broken links or images (304 Bilder + alle internen Links über 142 HTML-Dateien geprüft, 0 Fehler)
 - [x] Mobile responsive at 375/768/1440px (Browser-QA abgeschlossen, 0 Overflow, Desktop-Header mit allen 12 Links ungeschnitten bei 1440px verifiziert)
 - [x] Core Web Vitals / Lighthouse >= 90 (Performance 99–100, Accessibility 100, Best Practices 100, SEO 100)
